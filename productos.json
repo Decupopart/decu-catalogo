@@ -39588,5 +39588,85 @@
     "emocion": "Energía",
     "impacto_visual": "Protagonista",
     "tecnica_visual": "Ilustrativa"
+  },
+  {
+    "codigo": "3498",
+    "mas_vendido": false,
+    "imagen": "media/catalogo/3498_PRODUCTO_T_01-183839a9b1cc-640.webp",
+    "nombre": "Cielo en Tres Arcanos",
+    "categoria": "Paisajes",
+    "subcategoria": "Universo",
+    "tonalidad": "Cálido",
+    "colores": [
+      "beige",
+      "blanco",
+      "ocre"
+    ],
+    "orientacion": "triptico",
+    "ambiente": "Hall de Entrada",
+    "estilo": "Clásico",
+    "emocion": "Misterio",
+    "impacto_visual": "Protagonista",
+    "tecnica_visual": "Ilustrativa"
+  },
+  {
+    "codigo": "3499",
+    "mas_vendido": false,
+    "imagen": "media/catalogo/3499_PRODUCTO_T_01-bf75bb6c25b9-640.webp",
+    "nombre": "Líneas de Galería",
+    "categoria": "Vintage",
+    "subcategoria": "General",
+    "tonalidad": "Neutro",
+    "colores": [
+      "blanco",
+      "gris",
+      "beige"
+    ],
+    "orientacion": "triptico",
+    "ambiente": "Oficina",
+    "estilo": "Minimalista",
+    "emocion": "Calma",
+    "impacto_visual": "Equilibrado",
+    "tecnica_visual": "Ilustrativa"
+  },
+  {
+    "codigo": "3500",
+    "mas_vendido": false,
+    "imagen": "media/catalogo/3500_PRODUCTO_T_01-7285c5b2ca5d-640.webp",
+    "nombre": "Herbario de Soles",
+    "categoria": "Botanica",
+    "subcategoria": "Hojas",
+    "tonalidad": "Neutro",
+    "colores": [
+      "blanco",
+      "gris",
+      "naranja"
+    ],
+    "orientacion": "triptico",
+    "ambiente": "Comedor",
+    "estilo": "Elegante",
+    "emocion": "Armonía",
+    "impacto_visual": "Protagonista",
+    "tecnica_visual": "Ilustrativa"
+  },
+  {
+    "codigo": "3501",
+    "mas_vendido": false,
+    "imagen": "media/catalogo/3501_PRODUCTO_T_01-1080e8af9bdd-640.webp",
+    "nombre": "Rosas de Malaquita",
+    "categoria": "Botanica",
+    "subcategoria": "Flores",
+    "tonalidad": "Frío",
+    "colores": [
+      "blanco",
+      "negro",
+      "verde"
+    ],
+    "orientacion": "triptico",
+    "ambiente": "Living",
+    "estilo": "Elegante",
+    "emocion": "Elegancia",
+    "impacto_visual": "Protagonista",
+    "tecnica_visual": "Digital/3D"
   }
 ]
