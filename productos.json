@@ -39668,5 +39668,63 @@
     "emocion": "Elegancia",
     "impacto_visual": "Protagonista",
     "tecnica_visual": "Digital/3D"
+  },
+  {
+    "codigo": "3502",
+    "mas_vendido": false,
+    "imagen": "media/catalogo/3502_PRODUCTO_T_01-aaa69a68ca83-640.webp",
+    "nombre": "Dosel de Jade",
+    "categoria": "Botanica",
+    "subcategoria": "Hojas",
+    "tonalidad": "Frío",
+    "colores": [
+      "verde"
+    ],
+    "orientacion": "triptico",
+    "ambiente": "Living",
+    "estilo": "Elegante",
+    "emocion": "Energía",
+    "impacto_visual": "Protagonista",
+    "tecnica_visual": "Digital/3D"
+  },
+  {
+    "codigo": "3503",
+    "mas_vendido": false,
+    "imagen": "media/catalogo/3503_PRODUCTO_T_01-08e6b8bc1117-640.webp",
+    "nombre": "Órbitas de Esmeralda",
+    "categoria": "Abstracto",
+    "subcategoria": "General",
+    "tonalidad": "Oscuro",
+    "colores": [
+      "verde",
+      "marron",
+      "negro"
+    ],
+    "orientacion": "triptico",
+    "ambiente": "Hall de Entrada",
+    "estilo": "Elegante",
+    "emocion": "Armonía",
+    "impacto_visual": "Protagonista",
+    "tecnica_visual": "Abstracta"
+  },
+  {
+    "codigo": "3504",
+    "mas_vendido": false,
+    "imagen": "media/catalogo/3504_PRODUCTO_T_01-c439de5ac414-640.webp",
+    "nombre": "Nervaduras de Oro",
+    "categoria": "Botanica",
+    "subcategoria": "Hojas",
+    "tonalidad": "Frío",
+    "colores": [
+      "azul",
+      "blanco",
+      "verde"
+    ],
+    "orientacion": "triptico",
+    "ambiente": "Comedor",
+    "estilo": "Elegante",
+    "emocion": "Elegancia",
+    "impacto_visual": "Protagonista",
+    "tecnica_visual": "Digital/3D"
   }
 ]
