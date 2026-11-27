@@ -39548,5 +39548,25 @@
     "emocion": "Inspiración",
     "impacto_visual": "Protagonista",
     "tecnica_visual": "Ilustrativa"
+  },
+  {
+    "codigo": "3496",
+    "mas_vendido": false,
+    "imagen": "media/catalogo/3496_PRODUCTO_T_01-1726d3f1f218-640.webp",
+    "nombre": "Órbitas de Ámbar",
+    "categoria": "Botanica",
+    "subcategoria": "Hojas",
+    "tonalidad": "Cálido",
+    "colores": [
+      "blanco",
+      "verde",
+      "naranja"
+    ],
+    "orientacion": "triptico",
+    "ambiente": "Living",
+    "estilo": "Boho",
+    "emocion": "Armonía",
+    "impacto_visual": "Protagonista",
+    "tecnica_visual": "Ilustrativa"
   }
 ]
