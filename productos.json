@@ -39568,5 +39568,25 @@
     "emocion": "Armonía",
     "impacto_visual": "Protagonista",
     "tecnica_visual": "Ilustrativa"
+  },
+  {
+    "codigo": "3497",
+    "mas_vendido": false,
+    "imagen": "media/catalogo/3497_PRODUCTO_T_01-54cd1253afc3-640.webp",
+    "nombre": "Bauhaus en Tres Tiempos",
+    "categoria": "Vintage",
+    "subcategoria": "General",
+    "tonalidad": "Neutro",
+    "colores": [
+      "blanco",
+      "negro",
+      "azul"
+    ],
+    "orientacion": "triptico",
+    "ambiente": "Oficina",
+    "estilo": "Moderno",
+    "emocion": "Energía",
+    "impacto_visual": "Protagonista",
+    "tecnica_visual": "Ilustrativa"
   }
 ]
