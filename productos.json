@@ -39726,5 +39726,105 @@
     "emocion": "Elegancia",
     "impacto_visual": "Protagonista",
     "tecnica_visual": "Digital/3D"
+  },
+  {
+    "codigo": "3505",
+    "mas_vendido": false,
+    "imagen": "media/catalogo/3505_PRODUCTO_T_01-753f90a9a346-640.webp",
+    "nombre": "Compás de Añil",
+    "categoria": "Abstracto",
+    "subcategoria": "General",
+    "tonalidad": "Neutro",
+    "colores": [
+      "blanco",
+      "azul",
+      "gris"
+    ],
+    "orientacion": "triptico",
+    "ambiente": "Oficina",
+    "estilo": "Minimalista",
+    "emocion": "Armonía",
+    "impacto_visual": "Equilibrado",
+    "tecnica_visual": "Abstracta"
+  },
+  {
+    "codigo": "3506",
+    "mas_vendido": false,
+    "imagen": "media/catalogo/3506_PRODUCTO_T_01-c285b18c5f2a-640.webp",
+    "nombre": "Lomas de Arcilla",
+    "categoria": "Paisajes",
+    "subcategoria": "Montañas",
+    "tonalidad": "Cálido",
+    "colores": [
+      "naranja",
+      "blanco",
+      "beige"
+    ],
+    "orientacion": "triptico",
+    "ambiente": "Dormitorio",
+    "estilo": "Nórdico",
+    "emocion": "Calma",
+    "impacto_visual": "Equilibrado",
+    "tecnica_visual": "Ilustrativa"
+  },
+  {
+    "codigo": "3507",
+    "mas_vendido": false,
+    "imagen": "media/catalogo/3507_PRODUCTO_T_01-3defec09c07d-640.webp",
+    "nombre": "Orilla de Cobalto",
+    "categoria": "Paisajes",
+    "subcategoria": "Playa",
+    "tonalidad": "Frío",
+    "colores": [
+      "azul",
+      "blanco",
+      "naranja"
+    ],
+    "orientacion": "triptico",
+    "ambiente": "Living",
+    "estilo": "Clásico",
+    "emocion": "Libertad",
+    "impacto_visual": "Protagonista",
+    "tecnica_visual": "Pictórica"
+  },
+  {
+    "codigo": "3508",
+    "mas_vendido": false,
+    "imagen": "media/catalogo/3508_PRODUCTO_T_01-428ba6de3ef2-640.webp",
+    "nombre": "Pulso de Terracota",
+    "categoria": "Abstracto",
+    "subcategoria": "General",
+    "tonalidad": "Pastel",
+    "colores": [
+      "beige",
+      "marron",
+      "naranja"
+    ],
+    "orientacion": "triptico",
+    "ambiente": "Living",
+    "estilo": "Boho",
+    "emocion": "Energía",
+    "impacto_visual": "Protagonista",
+    "tecnica_visual": "Abstracta"
+  },
+  {
+    "codigo": "3509",
+    "mas_vendido": false,
+    "imagen": "media/catalogo/3509_PRODUCTO_T_01-85cc6a6bd1ec-640.webp",
+    "nombre": "Arquitectura en Sombra",
+    "categoria": "Arquitectura",
+    "subcategoria": "Interiores",
+    "tonalidad": "Blanco y Negro",
+    "colores": [
+      "gris",
+      "negro",
+      "blanco"
+    ],
+    "orientacion": "triptico",
+    "ambiente": "Oficina",
+    "estilo": "Industrial",
+    "emocion": "Fuerza",
+    "impacto_visual": "Protagonista",
+    "tecnica_visual": "Fotográfica"
   }
 ]
