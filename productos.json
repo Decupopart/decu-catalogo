@@ -39826,5 +39826,25 @@
     "emocion": "Fuerza",
     "impacto_visual": "Protagonista",
     "tecnica_visual": "Fotográfica"
+  },
+  {
+    "codigo": "3510",
+    "mas_vendido": false,
+    "imagen": "media/catalogo/3510_PRODUCTO_T_01-54e29ada05f1-640.webp",
+    "nombre": "Dosel de Oro y Ónix",
+    "categoria": "Botanica",
+    "subcategoria": "Hojas",
+    "tonalidad": "Cálido",
+    "colores": [
+      "beige",
+      "blanco",
+      "ocre"
+    ],
+    "orientacion": "triptico",
+    "ambiente": "Living",
+    "estilo": "Elegante",
+    "emocion": "Elegancia",
+    "impacto_visual": "Protagonista",
+    "tecnica_visual": "Digital/3D"
   }
 ]
