@@ -39846,5 +39846,24 @@
     "emocion": "Elegancia",
     "impacto_visual": "Protagonista",
     "tecnica_visual": "Digital/3D"
+  },
+  {
+    "codigo": "3511",
+    "mas_vendido": false,
+    "imagen": "media/catalogo/3511_PRODUCTO_T_01-cfb0e054b0a2-640.webp",
+    "nombre": "Besos de Tinta",
+    "categoria": "Mujer",
+    "subcategoria": "General",
+    "tonalidad": "Neutro",
+    "colores": [
+      "blanco",
+      "azul"
+    ],
+    "orientacion": "triptico",
+    "ambiente": "Dormitorio",
+    "estilo": "Moderno",
+    "emocion": "Alegría",
+    "impacto_visual": "Protagonista",
+    "tecnica_visual": "Collage/Mixta"
   }
 ]
