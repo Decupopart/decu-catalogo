@@ -39865,5 +39865,24 @@
     "emocion": "Alegría",
     "impacto_visual": "Protagonista",
     "tecnica_visual": "Collage/Mixta"
+  },
+  {
+    "codigo": "3512",
+    "mas_vendido": false,
+    "imagen": "media/catalogo/3512_PRODUCTO_T_01-6cd9ac6275dc-640.webp",
+    "nombre": "Donde el mar respira",
+    "categoria": "Animales",
+    "subcategoria": "Aves",
+    "tonalidad": "Blanco y Negro",
+    "colores": [
+      "blanco",
+      "gris"
+    ],
+    "orientacion": "triptico",
+    "ambiente": "Dormitorio",
+    "estilo": "Minimalista",
+    "emocion": "Calma",
+    "impacto_visual": "Suave",
+    "tecnica_visual": "Fotográfica"
   }
 ]
