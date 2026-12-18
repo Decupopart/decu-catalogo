@@ -39884,5 +39884,24 @@
     "emocion": "Calma",
     "impacto_visual": "Suave",
     "tecnica_visual": "Fotográfica"
+  },
+  {
+    "codigo": "3513",
+    "mas_vendido": false,
+    "imagen": "media/catalogo/3513_PRODUCTO_T_01-b5d02060092c-640.webp",
+    "nombre": "Tres formas de sentir",
+    "categoria": "Personas",
+    "subcategoria": "Mujer",
+    "tonalidad": "Blanco y Negro",
+    "colores": [
+      "blanco",
+      "gris"
+    ],
+    "orientacion": "triptico",
+    "ambiente": "Hall de Entrada",
+    "estilo": "Minimalista",
+    "emocion": "Armonía",
+    "impacto_visual": "Equilibrado",
+    "tecnica_visual": "Ilustrativa"
   }
 ]
