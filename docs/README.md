@@ -1,0 +1,1 @@
+GitHub Pages publica únicamente esta carpeta. El catálogo comercial se aloja en https://decupopart.pages.dev/. El código y los datos del repositorio se conservan como fuentes de trabajo. No cambiar el origen de Pages a la raíz.
