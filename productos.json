@@ -39903,5 +39903,1145 @@
     "emocion": "Armonía",
     "impacto_visual": "Equilibrado",
     "tecnica_visual": "Ilustrativa"
+  },
+  {
+    "codigo": "3514",
+    "mas_vendido": false,
+    "imagen": "media/catalogo/3514_PRODUCTO_T_01-177a39b31164-640.webp",
+    "nombre": "La orilla de los sueños",
+    "categoria": "Paisajes",
+    "subcategoria": "Playa",
+    "tonalidad": "Neutro",
+    "colores": [
+      "blanco",
+      "gris",
+      "azul"
+    ],
+    "orientacion": "triptico",
+    "ambiente": "Dormitorio",
+    "estilo": "Nórdico",
+    "emocion": "Libertad",
+    "impacto_visual": "Equilibrado",
+    "tecnica_visual": "Fotográfica"
+  },
+  {
+    "codigo": "3515",
+    "mas_vendido": false,
+    "imagen": "media/catalogo/3515_PRODUCTO_T_01-9a8d4010a8f3-640.webp",
+    "nombre": "Tesoros que dejó la marea",
+    "categoria": "Animales",
+    "subcategoria": "General",
+    "tonalidad": "Pastel",
+    "colores": [
+      "naranja",
+      "beige"
+    ],
+    "orientacion": "triptico",
+    "ambiente": "Baño",
+    "estilo": "Boho",
+    "emocion": "Calma",
+    "impacto_visual": "Suave",
+    "tecnica_visual": "Ilustrativa"
+  },
+  {
+    "codigo": "3516",
+    "mas_vendido": false,
+    "imagen": "media/catalogo/3516_PRODUCTO_T_01-d200118ec3b7-640.webp",
+    "nombre": "El tiempo de las hojas",
+    "categoria": "Botanica",
+    "subcategoria": "Hojas",
+    "tonalidad": "Tierra",
+    "colores": [
+      "beige",
+      "blanco",
+      "marron"
+    ],
+    "orientacion": "triptico",
+    "ambiente": "Living",
+    "estilo": "Nórdico",
+    "emocion": "Armonía",
+    "impacto_visual": "Suave",
+    "tecnica_visual": "Ilustrativa"
+  },
+  {
+    "codigo": "3517",
+    "mas_vendido": false,
+    "imagen": "media/catalogo/3517_PRODUCTO_T_01-c4a8fb231c20-640.webp",
+    "nombre": "Un verano en silencio",
+    "categoria": "Paisajes",
+    "subcategoria": "Playa",
+    "tonalidad": "Blanco y Negro",
+    "colores": [
+      "gris",
+      "blanco"
+    ],
+    "orientacion": "triptico",
+    "ambiente": "Oficina",
+    "estilo": "Moderno",
+    "emocion": "Calma",
+    "impacto_visual": "Equilibrado",
+    "tecnica_visual": "Fotográfica"
+  },
+  {
+    "codigo": "3518",
+    "mas_vendido": false,
+    "imagen": "media/catalogo/3518_PRODUCTO_T_01-16428b187b8f-640.webp",
+    "nombre": "Raíces del equilibrio",
+    "categoria": "Botanica",
+    "subcategoria": "Hojas",
+    "tonalidad": "Neutro",
+    "colores": [
+      "blanco",
+      "beige",
+      "naranja"
+    ],
+    "orientacion": "triptico",
+    "ambiente": "Hall de Entrada",
+    "estilo": "Boho",
+    "emocion": "Armonía",
+    "impacto_visual": "Equilibrado",
+    "tecnica_visual": "Ilustrativa"
+  },
+  {
+    "codigo": "3519",
+    "mas_vendido": false,
+    "imagen": "media/catalogo/3519_PRODUCTO_T_01-02df0553569b-640.webp",
+    "nombre": "Donde el cielo florece",
+    "categoria": "Botanica",
+    "subcategoria": "Flores",
+    "tonalidad": "Neutro",
+    "colores": [
+      "blanco",
+      "beige",
+      "gris"
+    ],
+    "orientacion": "triptico",
+    "ambiente": "Dormitorio",
+    "estilo": "Nórdico",
+    "emocion": "Calma",
+    "impacto_visual": "Suave",
+    "tecnica_visual": "Ilustrativa"
+  },
+  {
+    "codigo": "3520",
+    "mas_vendido": false,
+    "imagen": "media/catalogo/3520_PRODUCTO_T_01-cf57eceb3208-640.webp",
+    "nombre": "La flor de la noche",
+    "categoria": "Botanica",
+    "subcategoria": "Flores",
+    "tonalidad": "Neutro",
+    "colores": [
+      "gris",
+      "negro"
+    ],
+    "orientacion": "triptico",
+    "ambiente": "Living",
+    "estilo": "Elegante",
+    "emocion": "Elegancia",
+    "impacto_visual": "Protagonista",
+    "tecnica_visual": "Digital/3D"
+  },
+  {
+    "codigo": "3521",
+    "mas_vendido": false,
+    "imagen": "media/catalogo/3521_PRODUCTO_T_01-2ae570466a3c-640.webp",
+    "nombre": "Destellos de rebeldía",
+    "categoria": "Tematico",
+    "subcategoria": "General",
+    "tonalidad": "Blanco y Negro",
+    "colores": [
+      "negro",
+      "gris"
+    ],
+    "orientacion": "triptico",
+    "ambiente": "Oficina",
+    "estilo": "Industrial",
+    "emocion": "Fuerza",
+    "impacto_visual": "Protagonista",
+    "tecnica_visual": "Fotográfica"
+  },
+  {
+    "codigo": "3522",
+    "mas_vendido": false,
+    "imagen": "media/catalogo/3522_PRODUCTO_T_01-4384189ef38d-640.webp",
+    "nombre": "Arquitectura de la calma",
+    "categoria": "Abstracto",
+    "subcategoria": "General",
+    "tonalidad": "Neutro",
+    "colores": [
+      "blanco",
+      "beige",
+      "ocre"
+    ],
+    "orientacion": "triptico",
+    "ambiente": "Hall de Entrada",
+    "estilo": "Minimalista",
+    "emocion": "Armonía",
+    "impacto_visual": "Equilibrado",
+    "tecnica_visual": "Abstracta"
+  },
+  {
+    "codigo": "3523",
+    "mas_vendido": false,
+    "imagen": "media/catalogo/3523_PRODUCTO_T_01-5b8321804827-640.webp",
+    "nombre": "Habitarse por dentro",
+    "categoria": "Frases",
+    "subcategoria": "General",
+    "tonalidad": "Neutro",
+    "colores": [
+      "blanco",
+      "rosa",
+      "naranja"
+    ],
+    "orientacion": "triptico",
+    "ambiente": "Dormitorio",
+    "estilo": "Minimalista",
+    "emocion": "Inspiración",
+    "impacto_visual": "Equilibrado",
+    "tecnica_visual": "Ilustrativa"
+  },
+  {
+    "codigo": "3524",
+    "mas_vendido": false,
+    "imagen": "media/catalogo/3524_PRODUCTO_T_01-95f5868937f7-640.webp",
+    "nombre": "El jardín de la corriente",
+    "categoria": "Animales",
+    "subcategoria": "General",
+    "tonalidad": "Frío",
+    "colores": [
+      "verde",
+      "azul"
+    ],
+    "orientacion": "triptico",
+    "ambiente": "Living",
+    "estilo": "Boho",
+    "emocion": "Armonía",
+    "impacto_visual": "Protagonista",
+    "tecnica_visual": "Ilustrativa"
+  },
+  {
+    "codigo": "3525",
+    "mas_vendido": false,
+    "imagen": "media/catalogo/3525_PRODUCTO_T_01-6bcd923cb7df-640.webp",
+    "nombre": "Danza de los opuestos",
+    "categoria": "Animales",
+    "subcategoria": "General",
+    "tonalidad": "Tierra",
+    "colores": [
+      "beige",
+      "ocre",
+      "marron"
+    ],
+    "orientacion": "triptico",
+    "ambiente": "Oficina",
+    "estilo": "Elegante",
+    "emocion": "Armonía",
+    "impacto_visual": "Equilibrado",
+    "tecnica_visual": "Ilustrativa"
+  },
+  {
+    "codigo": "3526",
+    "mas_vendido": false,
+    "imagen": "media/catalogo/3526_PRODUCTO_T_01-1384abc92872-640.webp",
+    "nombre": "Fluir sin prisa",
+    "categoria": "Animales",
+    "subcategoria": "General",
+    "tonalidad": "Pastel",
+    "colores": [
+      "beige",
+      "blanco",
+      "naranja"
+    ],
+    "orientacion": "triptico",
+    "ambiente": "Dormitorio",
+    "estilo": "Minimalista",
+    "emocion": "Calma",
+    "impacto_visual": "Equilibrado",
+    "tecnica_visual": "Ilustrativa"
+  },
+  {
+    "codigo": "3527",
+    "mas_vendido": false,
+    "imagen": "media/catalogo/3527_PRODUCTO_T_01-0ac9492dfad1-640.webp",
+    "nombre": "El pan de la esperanza",
+    "categoria": "Cristianismo",
+    "subcategoria": "General",
+    "tonalidad": "Pastel",
+    "colores": [
+      "beige",
+      "naranja",
+      "marron"
+    ],
+    "orientacion": "triptico",
+    "ambiente": "Comedor",
+    "estilo": "Boho",
+    "emocion": "Inspiración",
+    "impacto_visual": "Equilibrado",
+    "tecnica_visual": "Ilustrativa"
+  },
+  {
+    "codigo": "3528",
+    "mas_vendido": false,
+    "imagen": "media/catalogo/3528_PRODUCTO_T_01-ba943ae4837a-640.webp",
+    "nombre": "Todo vuelve a amanecer",
+    "categoria": "Paisajes",
+    "subcategoria": "Campo",
+    "tonalidad": "Tierra",
+    "colores": [
+      "beige",
+      "naranja",
+      "ocre"
+    ],
+    "orientacion": "triptico",
+    "ambiente": "Living",
+    "estilo": "Boho",
+    "emocion": "Alegría",
+    "impacto_visual": "Protagonista",
+    "tecnica_visual": "Ilustrativa"
+  },
+  {
+    "codigo": "3529",
+    "mas_vendido": false,
+    "imagen": "media/catalogo/3529_PRODUCTO_T_01-cc271eff3812-640.webp",
+    "nombre": "El arte de transformarse",
+    "categoria": "Frases",
+    "subcategoria": "General",
+    "tonalidad": "Tierra",
+    "colores": [
+      "beige",
+      "gris",
+      "ocre"
+    ],
+    "orientacion": "triptico",
+    "ambiente": "Oficina",
+    "estilo": "Moderno",
+    "emocion": "Inspiración",
+    "impacto_visual": "Protagonista",
+    "tecnica_visual": "Ilustrativa"
+  },
+  {
+    "codigo": "3530",
+    "mas_vendido": false,
+    "imagen": "media/catalogo/3530_PRODUCTO_T_01-38024d7800dc-640.webp",
+    "nombre": "La luz entre los pétalos",
+    "categoria": "Botanica",
+    "subcategoria": "Flores",
+    "tonalidad": "Cálido",
+    "colores": [
+      "naranja",
+      "beige",
+      "marron"
+    ],
+    "orientacion": "triptico",
+    "ambiente": "Comedor",
+    "estilo": "Elegante",
+    "emocion": "Elegancia",
+    "impacto_visual": "Equilibrado",
+    "tecnica_visual": "Ilustrativa"
+  },
+  {
+    "codigo": "3531",
+    "mas_vendido": false,
+    "imagen": "media/catalogo/3531_PRODUCTO_T_01-ce7fcee206c7-640.webp",
+    "nombre": "Horizontes de fe",
+    "categoria": "Cristianismo",
+    "subcategoria": "General",
+    "tonalidad": "Cálido",
+    "colores": [
+      "beige",
+      "naranja",
+      "verde"
+    ],
+    "orientacion": "triptico",
+    "ambiente": "Hall de Entrada",
+    "estilo": "Boho",
+    "emocion": "Calma",
+    "impacto_visual": "Equilibrado",
+    "tecnica_visual": "Ilustrativa"
+  },
+  {
+    "codigo": "3532",
+    "mas_vendido": false,
+    "imagen": "media/catalogo/3532_PRODUCTO_T_01-3c9295fa3f2b-640.webp",
+    "nombre": "La paz de su presencia",
+    "categoria": "Cristianismo",
+    "subcategoria": "General",
+    "tonalidad": "Tierra",
+    "colores": [
+      "blanco",
+      "beige",
+      "ocre"
+    ],
+    "orientacion": "triptico",
+    "ambiente": "Dormitorio",
+    "estilo": "Clásico",
+    "emocion": "Calma",
+    "impacto_visual": "Suave",
+    "tecnica_visual": "Pictórica"
+  },
+  {
+    "codigo": "3533",
+    "mas_vendido": false,
+    "imagen": "media/catalogo/3533_PRODUCTO_T_01-c281a52b2f57-640.webp",
+    "nombre": "En brazos de lo eterno",
+    "categoria": "Cristianismo",
+    "subcategoria": "General",
+    "tonalidad": "Pastel",
+    "colores": [
+      "beige",
+      "naranja",
+      "marron"
+    ],
+    "orientacion": "triptico",
+    "ambiente": "Living",
+    "estilo": "Clásico",
+    "emocion": "Armonía",
+    "impacto_visual": "Protagonista",
+    "tecnica_visual": "Pictórica"
+  },
+  {
+    "codigo": "3534",
+    "mas_vendido": false,
+    "imagen": "media/catalogo/3534_PRODUCTO_T_01-65f1126e5846-640.webp",
+    "nombre": "El alba de la promesa",
+    "categoria": "Cristianismo",
+    "subcategoria": "General",
+    "tonalidad": "Tierra",
+    "colores": [
+      "marron",
+      "naranja",
+      "beige"
+    ],
+    "orientacion": "triptico",
+    "ambiente": "Living",
+    "estilo": "Clásico",
+    "emocion": "Inspiración",
+    "impacto_visual": "Equilibrado",
+    "tecnica_visual": "Pictórica"
+  },
+  {
+    "codigo": "3535",
+    "mas_vendido": false,
+    "imagen": "media/catalogo/3535_PRODUCTO_T_01-c95746315084-640.webp",
+    "nombre": "Pasos sobre la esperanza",
+    "categoria": "Cristianismo",
+    "subcategoria": "General",
+    "tonalidad": "Pastel",
+    "colores": [
+      "naranja",
+      "beige",
+      "marron"
+    ],
+    "orientacion": "triptico",
+    "ambiente": "Hall de Entrada",
+    "estilo": "Clásico",
+    "emocion": "Inspiración",
+    "impacto_visual": "Equilibrado",
+    "tecnica_visual": "Pictórica"
+  },
+  {
+    "codigo": "3536",
+    "mas_vendido": false,
+    "imagen": "media/catalogo/3536_PRODUCTO_T_01-39f2d352e7de-640.webp",
+    "nombre": "Después de la piedra",
+    "categoria": "Cristianismo",
+    "subcategoria": "General",
+    "tonalidad": "Pastel",
+    "colores": [
+      "beige",
+      "naranja"
+    ],
+    "orientacion": "triptico",
+    "ambiente": "Dormitorio",
+    "estilo": "Minimalista",
+    "emocion": "Calma",
+    "impacto_visual": "Suave",
+    "tecnica_visual": "Ilustrativa"
+  },
+  {
+    "codigo": "3537",
+    "mas_vendido": false,
+    "imagen": "media/catalogo/3537_PRODUCTO_T_01-8d2bc9d86787-640.webp",
+    "nombre": "Coronadas de primavera",
+    "categoria": "Personas",
+    "subcategoria": "Mujer",
+    "tonalidad": "Cálido",
+    "colores": [
+      "gris",
+      "marron",
+      "beige"
+    ],
+    "orientacion": "triptico",
+    "ambiente": "Living",
+    "estilo": "Elegante",
+    "emocion": "Elegancia",
+    "impacto_visual": "Protagonista",
+    "tecnica_visual": "Digital/3D"
+  },
+  {
+    "codigo": "3538",
+    "mas_vendido": false,
+    "imagen": "media/catalogo/3538_PRODUCTO_T_01-4a990750e80f-640.webp",
+    "nombre": "El idioma del encuentro",
+    "categoria": "Romantico",
+    "subcategoria": "pareja",
+    "tonalidad": "Cálido",
+    "colores": [
+      "beige",
+      "blanco",
+      "gris"
+    ],
+    "orientacion": "triptico",
+    "ambiente": "Dormitorio",
+    "estilo": "Moderno",
+    "emocion": "Romanticismo",
+    "impacto_visual": "Equilibrado",
+    "tecnica_visual": "Pictórica"
+  },
+  {
+    "codigo": "3539",
+    "mas_vendido": false,
+    "imagen": "media/catalogo/3539_PRODUCTO_T_01-a0a953f05f41-640.webp",
+    "nombre": "La forma de la luz",
+    "categoria": "Personas",
+    "subcategoria": "Mujer",
+    "tonalidad": "Oscuro",
+    "colores": [
+      "negro",
+      "marron"
+    ],
+    "orientacion": "triptico",
+    "ambiente": "Living",
+    "estilo": "Elegante",
+    "emocion": "Libertad",
+    "impacto_visual": "Protagonista",
+    "tecnica_visual": "Digital/3D"
+  },
+  {
+    "codigo": "3540",
+    "mas_vendido": false,
+    "imagen": "media/catalogo/3540_PRODUCTO_T_01-6e8716719284-640.webp",
+    "nombre": "Miradas de oro",
+    "categoria": "Personas",
+    "subcategoria": "Mujer",
+    "tonalidad": "Neutro",
+    "colores": [
+      "gris",
+      "blanco",
+      "negro"
+    ],
+    "orientacion": "triptico",
+    "ambiente": "Living",
+    "estilo": "Elegante",
+    "emocion": "Elegancia",
+    "impacto_visual": "Protagonista",
+    "tecnica_visual": "Collage/Mixta"
+  },
+  {
+    "codigo": "3541",
+    "mas_vendido": false,
+    "imagen": "media/catalogo/3541_PRODUCTO_T_01-4085ede57f7e-640.webp",
+    "nombre": "La voz del carmesí",
+    "categoria": "Personas",
+    "subcategoria": "Mujer",
+    "tonalidad": "Cálido",
+    "colores": [
+      "gris",
+      "negro",
+      "ocre"
+    ],
+    "orientacion": "triptico",
+    "ambiente": "Living",
+    "estilo": "Moderno",
+    "emocion": "Fuerza",
+    "impacto_visual": "Protagonista",
+    "tecnica_visual": "Collage/Mixta"
+  },
+  {
+    "codigo": "3542",
+    "mas_vendido": false,
+    "imagen": "media/catalogo/3542_PRODUCTO_T_01-a981107e9379-640.webp",
+    "nombre": "El silencio que nos habita",
+    "categoria": "Personas",
+    "subcategoria": "Mujer",
+    "tonalidad": "Tierra",
+    "colores": [
+      "beige",
+      "ocre",
+      "marron"
+    ],
+    "orientacion": "triptico",
+    "ambiente": "Dormitorio",
+    "estilo": "Elegante",
+    "emocion": "Calma",
+    "impacto_visual": "Equilibrado",
+    "tecnica_visual": "Collage/Mixta"
+  },
+  {
+    "codigo": "3543",
+    "mas_vendido": false,
+    "imagen": "media/catalogo/3543_PRODUCTO_T_01-ef65d3471016-640.webp",
+    "nombre": "Mitades de un misterio",
+    "categoria": "Personas",
+    "subcategoria": "Mujer",
+    "tonalidad": "Neutro",
+    "colores": [
+      "gris",
+      "negro"
+    ],
+    "orientacion": "triptico",
+    "ambiente": "Hall de Entrada",
+    "estilo": "Elegante",
+    "emocion": "Misterio",
+    "impacto_visual": "Protagonista",
+    "tecnica_visual": "Collage/Mixta"
+  },
+  {
+    "codigo": "3544",
+    "mas_vendido": false,
+    "imagen": "media/catalogo/3544_PRODUCTO_T_01-ea19c47c1f23-640.webp",
+    "nombre": "Lo que arde por dentro",
+    "categoria": "Personas",
+    "subcategoria": "Mujer",
+    "tonalidad": "Neutro",
+    "colores": [
+      "gris",
+      "negro"
+    ],
+    "orientacion": "triptico",
+    "ambiente": "Oficina",
+    "estilo": "Industrial",
+    "emocion": "Fuerza",
+    "impacto_visual": "Protagonista",
+    "tecnica_visual": "Collage/Mixta"
+  },
+  {
+    "codigo": "3545",
+    "mas_vendido": false,
+    "imagen": "media/catalogo/3545_PRODUCTO_T_01-e50a24fac657-640.webp",
+    "nombre": "Donde descansa el brillo",
+    "categoria": "Personas",
+    "subcategoria": "Mujer",
+    "tonalidad": "Cálido",
+    "colores": [
+      "gris",
+      "negro",
+      "marron"
+    ],
+    "orientacion": "triptico",
+    "ambiente": "Dormitorio",
+    "estilo": "Elegante",
+    "emocion": "Misterio",
+    "impacto_visual": "Protagonista",
+    "tecnica_visual": "Collage/Mixta"
+  },
+  {
+    "codigo": "3546",
+    "mas_vendido": false,
+    "imagen": "media/catalogo/3546_PRODUCTO_T_01-98298cc4c268-640.webp",
+    "nombre": "Las sombras también sueñan",
+    "categoria": "Personas",
+    "subcategoria": "Mujer",
+    "tonalidad": "Neutro",
+    "colores": [
+      "gris",
+      "negro"
+    ],
+    "orientacion": "triptico",
+    "ambiente": "Hall de Entrada",
+    "estilo": "Moderno",
+    "emocion": "Misterio",
+    "impacto_visual": "Protagonista",
+    "tecnica_visual": "Collage/Mixta"
+  },
+  {
+    "codigo": "3547",
+    "mas_vendido": false,
+    "imagen": "media/catalogo/3547_PRODUCTO_T_01-ddbd8d699870-640.webp",
+    "nombre": "Botánica del horizonte",
+    "categoria": "Botanica",
+    "subcategoria": "Hojas",
+    "tonalidad": "Neutro",
+    "colores": [
+      "blanco",
+      "gris",
+      "azul"
+    ],
+    "orientacion": "triptico",
+    "ambiente": "Oficina",
+    "estilo": "Nórdico",
+    "emocion": "Armonía",
+    "impacto_visual": "Equilibrado",
+    "tecnica_visual": "Ilustrativa"
+  },
+  {
+    "codigo": "3548",
+    "mas_vendido": false,
+    "imagen": "media/catalogo/3548_PRODUCTO_T_01-31da6f3e5717-640.webp",
+    "nombre": "Nuestro pequeño universo",
+    "categoria": "Frases",
+    "subcategoria": "General",
+    "tonalidad": "Blanco y Negro",
+    "colores": [
+      "blanco",
+      "gris"
+    ],
+    "orientacion": "triptico",
+    "ambiente": "Living",
+    "estilo": "Minimalista",
+    "emocion": "Armonía",
+    "impacto_visual": "Equilibrado",
+    "tecnica_visual": "Ilustrativa"
+  },
+  {
+    "codigo": "3549",
+    "mas_vendido": false,
+    "imagen": "media/catalogo/3549_PRODUCTO_T_01-4ea4bd985145-640.webp",
+    "nombre": "La geometría de lo vivo",
+    "categoria": "Botanica",
+    "subcategoria": "Hojas",
+    "tonalidad": "Neutro",
+    "colores": [
+      "blanco",
+      "gris",
+      "verde"
+    ],
+    "orientacion": "triptico",
+    "ambiente": "Living",
+    "estilo": "Nórdico",
+    "emocion": "Armonía",
+    "impacto_visual": "Equilibrado",
+    "tecnica_visual": "Ilustrativa"
+  },
+  {
+    "codigo": "3550",
+    "mas_vendido": false,
+    "imagen": "media/catalogo/3550_PRODUCTO_T_01-730aa188760d-640.webp",
+    "nombre": "Lo pequeño también florece",
+    "categoria": "Botanica",
+    "subcategoria": "Hojas",
+    "tonalidad": "Cálido",
+    "colores": [
+      "blanco",
+      "beige"
+    ],
+    "orientacion": "triptico",
+    "ambiente": "Pasillo",
+    "estilo": "Minimalista",
+    "emocion": "Calma",
+    "impacto_visual": "Suave",
+    "tecnica_visual": "Ilustrativa"
+  },
+  {
+    "codigo": "3551",
+    "mas_vendido": false,
+    "imagen": "media/catalogo/3551_PRODUCTO_T_01-f62e6b30fb1f-640.webp",
+    "nombre": "La gracia de crecer",
+    "categoria": "Botanica",
+    "subcategoria": "Hojas",
+    "tonalidad": "Cálido",
+    "colores": [
+      "blanco",
+      "beige"
+    ],
+    "orientacion": "triptico",
+    "ambiente": "Dormitorio",
+    "estilo": "Nórdico",
+    "emocion": "Calma",
+    "impacto_visual": "Suave",
+    "tecnica_visual": "Ilustrativa"
+  },
+  {
+    "codigo": "3552",
+    "mas_vendido": false,
+    "imagen": "media/catalogo/3552_PRODUCTO_T_01-aa133d95c3d4-640.webp",
+    "nombre": "El pulso de la savia",
+    "categoria": "Botanica",
+    "subcategoria": "Hojas",
+    "tonalidad": "Cálido",
+    "colores": [
+      "blanco",
+      "beige"
+    ],
+    "orientacion": "triptico",
+    "ambiente": "Hall de Entrada",
+    "estilo": "Nórdico",
+    "emocion": "Armonía",
+    "impacto_visual": "Equilibrado",
+    "tecnica_visual": "Ilustrativa"
+  },
+  {
+    "codigo": "3553",
+    "mas_vendido": false,
+    "imagen": "media/catalogo/3553_PRODUCTO_T_01-d0d69150f7d1-640.webp",
+    "nombre": "Memoria de un jardín",
+    "categoria": "Botanica",
+    "subcategoria": "Flores",
+    "tonalidad": "Pastel",
+    "colores": [
+      "beige",
+      "naranja",
+      "marron"
+    ],
+    "orientacion": "triptico",
+    "ambiente": "Comedor",
+    "estilo": "Boho",
+    "emocion": "Calma",
+    "impacto_visual": "Equilibrado",
+    "tecnica_visual": "Ilustrativa"
+  },
+  {
+    "codigo": "3554",
+    "mas_vendido": false,
+    "imagen": "media/catalogo/3554_PRODUCTO_T_01-e0ae079e8c06-640.webp",
+    "nombre": "Un suspiro de naturaleza",
+    "categoria": "Botanica",
+    "subcategoria": "Hojas",
+    "tonalidad": "Neutro",
+    "colores": [
+      "blanco",
+      "gris"
+    ],
+    "orientacion": "triptico",
+    "ambiente": "Dormitorio",
+    "estilo": "Nórdico",
+    "emocion": "Calma",
+    "impacto_visual": "Suave",
+    "tecnica_visual": "Ilustrativa"
+  },
+  {
+    "codigo": "3555",
+    "mas_vendido": false,
+    "imagen": "media/catalogo/3555_PRODUCTO_T_01-009e4e72f595-640.webp",
+    "nombre": "La tierra guarda luz",
+    "categoria": "Abstracto",
+    "subcategoria": "General",
+    "tonalidad": "Pastel",
+    "colores": [
+      "beige",
+      "ocre",
+      "naranja"
+    ],
+    "orientacion": "triptico",
+    "ambiente": "Living",
+    "estilo": "Elegante",
+    "emocion": "Elegancia",
+    "impacto_visual": "Protagonista",
+    "tecnica_visual": "Abstracta"
+  },
+  {
+    "codigo": "3556",
+    "mas_vendido": false,
+    "imagen": "media/catalogo/3556_PRODUCTO_T_01-09b96e46d4db-640.webp",
+    "nombre": "La ternura del brote",
+    "categoria": "Botanica",
+    "subcategoria": "Flores",
+    "tonalidad": "Pastel",
+    "colores": [
+      "beige",
+      "verde",
+      "blanco"
+    ],
+    "orientacion": "triptico",
+    "ambiente": "Dormitorio",
+    "estilo": "Nórdico",
+    "emocion": "Armonía",
+    "impacto_visual": "Equilibrado",
+    "tecnica_visual": "Ilustrativa"
+  },
+  {
+    "codigo": "3557",
+    "mas_vendido": false,
+    "imagen": "media/catalogo/3557_PRODUCTO_T_01-e104f7c1170a-640.webp",
+    "nombre": "Flores en voz baja",
+    "categoria": "Botanica",
+    "subcategoria": "Flores",
+    "tonalidad": "Blanco y Negro",
+    "colores": [
+      "gris",
+      "blanco"
+    ],
+    "orientacion": "triptico",
+    "ambiente": "Pasillo",
+    "estilo": "Minimalista",
+    "emocion": "Calma",
+    "impacto_visual": "Suave",
+    "tecnica_visual": "Ilustrativa"
+  },
+  {
+    "codigo": "3558",
+    "mas_vendido": false,
+    "imagen": "media/catalogo/3558_PRODUCTO_T_01-b2d713db8ef1-640.webp",
+    "nombre": "La delicadeza de existir",
+    "categoria": "Botanica",
+    "subcategoria": "Hojas",
+    "tonalidad": "Neutro",
+    "colores": [
+      "blanco",
+      "beige",
+      "gris"
+    ],
+    "orientacion": "triptico",
+    "ambiente": "Dormitorio",
+    "estilo": "Minimalista",
+    "emocion": "Calma",
+    "impacto_visual": "Suave",
+    "tecnica_visual": "Ilustrativa"
+  },
+  {
+    "codigo": "3559",
+    "mas_vendido": false,
+    "imagen": "media/catalogo/3559_PRODUCTO_T_01-f7a33220be93-640.webp",
+    "nombre": "Huellas de lo esencial",
+    "categoria": "Botanica",
+    "subcategoria": "Hojas",
+    "tonalidad": "Cálido",
+    "colores": [
+      "blanco",
+      "beige",
+      "naranja"
+    ],
+    "orientacion": "triptico",
+    "ambiente": "Pasillo",
+    "estilo": "Minimalista",
+    "emocion": "Armonía",
+    "impacto_visual": "Suave",
+    "tecnica_visual": "Ilustrativa"
+  },
+  {
+    "codigo": "3560",
+    "mas_vendido": false,
+    "imagen": "media/catalogo/3560_PRODUCTO_T_01-af13df0865fb-640.webp",
+    "nombre": "La frescura de lo simple",
+    "categoria": "Botanica",
+    "subcategoria": "Hojas",
+    "tonalidad": "Neutro",
+    "colores": [
+      "blanco",
+      "gris",
+      "verde"
+    ],
+    "orientacion": "triptico",
+    "ambiente": "Comedor",
+    "estilo": "Nórdico",
+    "emocion": "Calma",
+    "impacto_visual": "Suave",
+    "tecnica_visual": "Ilustrativa"
+  },
+  {
+    "codigo": "3561",
+    "mas_vendido": false,
+    "imagen": "media/catalogo/3561_PRODUCTO_T_01-460485c8fda5-640.webp",
+    "nombre": "Celebrar la primavera",
+    "categoria": "Botanica",
+    "subcategoria": "Flores",
+    "tonalidad": "Cálido",
+    "colores": [
+      "beige",
+      "naranja",
+      "azul"
+    ],
+    "orientacion": "triptico",
+    "ambiente": "Comedor",
+    "estilo": "Boho",
+    "emocion": "Alegría",
+    "impacto_visual": "Protagonista",
+    "tecnica_visual": "Ilustrativa"
+  },
+  {
+    "codigo": "3562",
+    "mas_vendido": false,
+    "imagen": "media/catalogo/3562_PRODUCTO_T_01-cb58156007b2-640.webp",
+    "nombre": "Entre hojas y formas",
+    "categoria": "Botanica",
+    "subcategoria": "Hojas",
+    "tonalidad": "Pastel",
+    "colores": [
+      "beige",
+      "verde",
+      "naranja"
+    ],
+    "orientacion": "triptico",
+    "ambiente": "Oficina",
+    "estilo": "Moderno",
+    "emocion": "Armonía",
+    "impacto_visual": "Equilibrado",
+    "tecnica_visual": "Ilustrativa"
+  },
+  {
+    "codigo": "3563",
+    "mas_vendido": false,
+    "imagen": "media/catalogo/3563_PRODUCTO_T_01-bfbea73c27cd-640.webp",
+    "nombre": "Poemas del campo",
+    "categoria": "Botanica",
+    "subcategoria": "Flores",
+    "tonalidad": "Neutro",
+    "colores": [
+      "blanco",
+      "beige"
+    ],
+    "orientacion": "triptico",
+    "ambiente": "Dormitorio",
+    "estilo": "Nórdico",
+    "emocion": "Alegría",
+    "impacto_visual": "Suave",
+    "tecnica_visual": "Ilustrativa"
+  },
+  {
+    "codigo": "3564",
+    "mas_vendido": false,
+    "imagen": "media/catalogo/3564_PRODUCTO_T_01-be488be8a98d-640.webp",
+    "nombre": "La casa de las hojas",
+    "categoria": "Botanica",
+    "subcategoria": "Hojas",
+    "tonalidad": "Pastel",
+    "colores": [
+      "verde",
+      "blanco"
+    ],
+    "orientacion": "triptico",
+    "ambiente": "Comedor",
+    "estilo": "Nórdico",
+    "emocion": "Armonía",
+    "impacto_visual": "Equilibrado",
+    "tecnica_visual": "Ilustrativa"
+  },
+  {
+    "codigo": "3565",
+    "mas_vendido": false,
+    "imagen": "media/catalogo/3565_PRODUCTO_T_01-fce9fa6b1630-640.webp",
+    "nombre": "Un refugio de verde",
+    "categoria": "Botanica",
+    "subcategoria": "Hojas",
+    "tonalidad": "Neutro",
+    "colores": [
+      "blanco",
+      "verde",
+      "gris"
+    ],
+    "orientacion": "triptico",
+    "ambiente": "Dormitorio",
+    "estilo": "Nórdico",
+    "emocion": "Calma",
+    "impacto_visual": "Suave",
+    "tecnica_visual": "Ilustrativa"
+  },
+  {
+    "codigo": "3566",
+    "mas_vendido": false,
+    "imagen": "media/catalogo/3566_PRODUCTO_T_01-2371b311bdc9-640.webp",
+    "nombre": "El ritmo de lo orgánico",
+    "categoria": "Botanica",
+    "subcategoria": "Hojas",
+    "tonalidad": "Frío",
+    "colores": [
+      "blanco",
+      "beige",
+      "verde"
+    ],
+    "orientacion": "triptico",
+    "ambiente": "Hall de Entrada",
+    "estilo": "Boho",
+    "emocion": "Armonía",
+    "impacto_visual": "Equilibrado",
+    "tecnica_visual": "Ilustrativa"
+  },
+  {
+    "codigo": "3567",
+    "mas_vendido": false,
+    "imagen": "media/catalogo/3567_PRODUCTO_T_01-aaf0eb16efb7-640.webp",
+    "nombre": "La música del equilibrio",
+    "categoria": "Abstracto",
+    "subcategoria": "General",
+    "tonalidad": "Neutro",
+    "colores": [
+      "blanco",
+      "gris",
+      "verde"
+    ],
+    "orientacion": "triptico",
+    "ambiente": "Oficina",
+    "estilo": "Minimalista",
+    "emocion": "Armonía",
+    "impacto_visual": "Equilibrado",
+    "tecnica_visual": "Abstracta"
+  },
+  {
+    "codigo": "3568",
+    "mas_vendido": false,
+    "imagen": "media/catalogo/3568_PRODUCTO_T_01-430e0fe2e7b4-640.webp",
+    "nombre": "Ciudades que florecen",
+    "categoria": "Botanica",
+    "subcategoria": "Flores",
+    "tonalidad": "Cálido",
+    "colores": [
+      "blanco",
+      "rosa",
+      "naranja"
+    ],
+    "orientacion": "triptico",
+    "ambiente": "Comedor",
+    "estilo": "Moderno",
+    "emocion": "Alegría",
+    "impacto_visual": "Protagonista",
+    "tecnica_visual": "Ilustrativa"
+  },
+  {
+    "codigo": "3569",
+    "mas_vendido": false,
+    "imagen": "media/catalogo/3569_PRODUCTO_T_01-13713e88ca23-640.webp",
+    "nombre": "La alegría de volver",
+    "categoria": "Botanica",
+    "subcategoria": "Flores",
+    "tonalidad": "Pastel",
+    "colores": [
+      "beige",
+      "ocre",
+      "rosa"
+    ],
+    "orientacion": "triptico",
+    "ambiente": "Living",
+    "estilo": "Nórdico",
+    "emocion": "Alegría",
+    "impacto_visual": "Equilibrado",
+    "tecnica_visual": "Ilustrativa"
+  },
+  {
+    "codigo": "3570",
+    "mas_vendido": false,
+    "imagen": "media/catalogo/3570_PRODUCTO_T_01-3e26993d5c43-640.webp",
+    "nombre": "Pequeñas razones para florecer",
+    "categoria": "Botanica",
+    "subcategoria": "Flores",
+    "tonalidad": "Neutro",
+    "colores": [
+      "blanco",
+      "gris"
+    ],
+    "orientacion": "triptico",
+    "ambiente": "Dormitorio",
+    "estilo": "Minimalista",
+    "emocion": "Calma",
+    "impacto_visual": "Suave",
+    "tecnica_visual": "Ilustrativa"
+  },
+  {
+    "codigo": "3571",
+    "mas_vendido": false,
+    "imagen": "media/catalogo/3571_PRODUCTO_T_01-a072e8000586-640.webp",
+    "nombre": "El abrazo de la selva",
+    "categoria": "Botanica",
+    "subcategoria": "Hojas",
+    "tonalidad": "Frío",
+    "colores": [
+      "blanco",
+      "verde"
+    ],
+    "orientacion": "triptico",
+    "ambiente": "Living",
+    "estilo": "Nórdico",
+    "emocion": "Armonía",
+    "impacto_visual": "Equilibrado",
+    "tecnica_visual": "Ilustrativa"
   }
 ]
