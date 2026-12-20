@@ -41043,5 +41043,25 @@
     "emocion": "Armonía",
     "impacto_visual": "Equilibrado",
     "tecnica_visual": "Ilustrativa"
+  },
+  {
+    "codigo": "3572",
+    "mas_vendido": false,
+    "imagen": "media/catalogo/3572_PRODUCTO_T_01-f227d459b96c-640.webp",
+    "nombre": "La pausa del vuelo",
+    "categoria": "Animales",
+    "subcategoria": "Aves",
+    "tonalidad": "Pastel",
+    "colores": [
+      "beige",
+      "ocre",
+      "naranja"
+    ],
+    "orientacion": "triptico",
+    "ambiente": "Dormitorio",
+    "estilo": "Nórdico",
+    "emocion": "Calma",
+    "impacto_visual": "Suave",
+    "tecnica_visual": "Ilustrativa"
   }
 ]

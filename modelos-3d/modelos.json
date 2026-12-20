@@ -25606,5 +25606,14 @@
     "alto_cm": 60,
     "profundidad_cm": 2.5,
     "piezas": 3
+  },
+  "3572": {
+    "modelo": "https://wild-cake-b28f.pablomolina2956.workers.dev/3572.glb",
+    "poster": "https://wild-cake-b28f.pablomolina2956.workers.dev/3572-poster.jpg",
+    "qr": "https://wild-cake-b28f.pablomolina2956.workers.dev/3572-qr.png",
+    "ancho_cm": 126,
+    "alto_cm": 60,
+    "profundidad_cm": 2.5,
+    "piezas": 3
   }
 }
