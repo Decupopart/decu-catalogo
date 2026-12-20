@@ -41063,5 +41063,44 @@
     "emocion": "Calma",
     "impacto_visual": "Suave",
     "tecnica_visual": "Ilustrativa"
+  },
+  {
+    "codigo": "3573",
+    "mas_vendido": false,
+    "imagen": "media/catalogo/3573_PRODUCTO_T_01-110d917fa876-640.webp",
+    "nombre": "Un pacto con la luna",
+    "categoria": "Animales",
+    "subcategoria": "Ciervo",
+    "tonalidad": "Cálido",
+    "colores": [
+      "blanco",
+      "beige",
+      "gris"
+    ],
+    "orientacion": "triptico",
+    "ambiente": "Living",
+    "estilo": "Elegante",
+    "emocion": "Elegancia",
+    "impacto_visual": "Protagonista",
+    "tecnica_visual": "Ilustrativa"
+  },
+  {
+    "codigo": "3574",
+    "mas_vendido": false,
+    "imagen": "media/catalogo/3574_PRODUCTO_T_01-d4637020da90-640.webp",
+    "nombre": "La orilla guarda silencio",
+    "categoria": "Animales",
+    "subcategoria": "Aves",
+    "tonalidad": "Pastel",
+    "colores": [
+      "beige",
+      "ocre"
+    ],
+    "orientacion": "triptico",
+    "ambiente": "Dormitorio",
+    "estilo": "Elegante",
+    "emocion": "Calma",
+    "impacto_visual": "Suave",
+    "tecnica_visual": "Pictórica"
   }
 ]

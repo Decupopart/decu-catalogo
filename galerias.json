@@ -206729,6 +206729,50 @@
           }
         }
       }
+    ],
+    "3573": [
+      {
+        "etiqueta": "Tríptico",
+        "variantes": {
+          "160": {
+            "ruta": "media/catalogo/3573_PRODUCTO_T_01-74bcc0227abf-160.webp",
+            "ancho": 160,
+            "bytes": 3226
+          },
+          "640": {
+            "ruta": "media/catalogo/3573_PRODUCTO_T_01-110d917fa876-640.webp",
+            "ancho": 640,
+            "bytes": 36054
+          },
+          "1254": {
+            "ruta": "media/catalogo/3573_PRODUCTO_T_01-5db0a63e1c77-1254.webp",
+            "ancho": 1254,
+            "bytes": 165076
+          }
+        }
+      }
+    ],
+    "3574": [
+      {
+        "etiqueta": "Tríptico",
+        "variantes": {
+          "160": {
+            "ruta": "media/catalogo/3574_PRODUCTO_T_01-b9e0729efcc8-160.webp",
+            "ancho": 160,
+            "bytes": 1502
+          },
+          "640": {
+            "ruta": "media/catalogo/3574_PRODUCTO_T_01-d4637020da90-640.webp",
+            "ancho": 640,
+            "bytes": 15936
+          },
+          "1254": {
+            "ruta": "media/catalogo/3574_PRODUCTO_T_01-97509f06a742-1254.webp",
+            "ancho": 1254,
+            "bytes": 85456
+          }
+        }
+      }
     ]
   }
 }
