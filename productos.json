@@ -41102,5 +41102,64 @@
     "emocion": "Calma",
     "impacto_visual": "Suave",
     "tecnica_visual": "Pictórica"
+  },
+  {
+    "codigo": "3575",
+    "mas_vendido": false,
+    "imagen": "media/catalogo/3575_PRODUCTO_T_01-fd6476742301-640.webp",
+    "nombre": "El cielo nos reúne",
+    "categoria": "Animales",
+    "subcategoria": "Aves",
+    "tonalidad": "Cálido",
+    "colores": [
+      "naranja",
+      "marron",
+      "gris"
+    ],
+    "orientacion": "triptico",
+    "ambiente": "Living",
+    "estilo": "Moderno",
+    "emocion": "Libertad",
+    "impacto_visual": "Protagonista",
+    "tecnica_visual": "Pictórica"
+  },
+  {
+    "codigo": "3576",
+    "mas_vendido": false,
+    "imagen": "media/catalogo/3576_PRODUCTO_T_01-13158301fe15-640.webp",
+    "nombre": "Travesía de oro",
+    "categoria": "Animales",
+    "subcategoria": "Aves",
+    "tonalidad": "Frío",
+    "colores": [
+      "azul",
+      "blanco"
+    ],
+    "orientacion": "triptico",
+    "ambiente": "Living",
+    "estilo": "Elegante",
+    "emocion": "Libertad",
+    "impacto_visual": "Protagonista",
+    "tecnica_visual": "Ilustrativa"
+  },
+  {
+    "codigo": "3577",
+    "mas_vendido": false,
+    "imagen": "media/catalogo/3577_PRODUCTO_T_01-6688e83972d9-640.webp",
+    "nombre": "Flores azules y oro",
+    "categoria": "Botanica",
+    "subcategoria": "Flores",
+    "tonalidad": "Frío",
+    "colores": [
+      "azul",
+      "blanco",
+      "gris"
+    ],
+    "orientacion": "triptico",
+    "ambiente": "Comedor",
+    "estilo": "Elegante",
+    "emocion": "Elegancia",
+    "impacto_visual": "Protagonista",
+    "tecnica_visual": "Pictórica"
   }
 ]
