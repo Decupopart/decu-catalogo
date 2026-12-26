@@ -41161,5 +41161,414 @@
     "emocion": "Elegancia",
     "impacto_visual": "Protagonista",
     "tecnica_visual": "Pictórica"
+  },
+  {
+    "codigo": "3578",
+    "mas_vendido": false,
+    "imagen": "media/catalogo/3578_PRODUCTO_T_01-9540878249d6-640.webp",
+    "nombre": "Abanicos del viento",
+    "categoria": "Botanica",
+    "subcategoria": "Hojas",
+    "tonalidad": "Cálido",
+    "colores": [
+      "blanco",
+      "azul",
+      "amarillo"
+    ],
+    "orientacion": "triptico",
+    "ambiente": "Living",
+    "estilo": "Elegante",
+    "emocion": "Elegancia",
+    "impacto_visual": "Protagonista",
+    "tecnica_visual": "Ilustrativa"
+  },
+  {
+    "codigo": "3579",
+    "mas_vendido": false,
+    "imagen": "media/catalogo/3579_PRODUCTO_T_01-75d673b34437-640.webp",
+    "nombre": "El pulso de los círculos",
+    "categoria": "Abstracto",
+    "subcategoria": "General",
+    "tonalidad": "Tierra",
+    "colores": [
+      "beige",
+      "naranja",
+      "negro"
+    ],
+    "orientacion": "triptico",
+    "ambiente": "Oficina",
+    "estilo": "Moderno",
+    "emocion": "Energía",
+    "impacto_visual": "Protagonista",
+    "tecnica_visual": "Abstracta"
+  },
+  {
+    "codigo": "3580",
+    "mas_vendido": false,
+    "imagen": "media/catalogo/3580_PRODUCTO_T_01-a52899c04ed2-640.webp",
+    "nombre": "Herbario del silencio",
+    "categoria": "Botanica",
+    "subcategoria": "Hojas",
+    "tonalidad": "Neutro",
+    "colores": [
+      "blanco",
+      "azul",
+      "gris"
+    ],
+    "orientacion": "triptico",
+    "ambiente": "Dormitorio",
+    "estilo": "Nórdico",
+    "emocion": "Calma",
+    "impacto_visual": "Equilibrado",
+    "tecnica_visual": "Ilustrativa"
+  },
+  {
+    "codigo": "3581",
+    "mas_vendido": false,
+    "imagen": "media/catalogo/3581_PRODUCTO_T_01-3bd73ca1c006-640.webp",
+    "nombre": "El peso de lo leve",
+    "categoria": "Plumas",
+    "subcategoria": "General",
+    "tonalidad": "Neutro",
+    "colores": [
+      "gris",
+      "beige"
+    ],
+    "orientacion": "triptico",
+    "ambiente": "Living",
+    "estilo": "Elegante",
+    "emocion": "Libertad",
+    "impacto_visual": "Protagonista",
+    "tecnica_visual": "Ilustrativa"
+  },
+  {
+    "codigo": "3582",
+    "mas_vendido": false,
+    "imagen": "media/catalogo/3582_PRODUCTO_T_01-e8b109b7c82b-640.webp",
+    "nombre": "El rostro del jardín",
+    "categoria": "Botanica",
+    "subcategoria": "Hojas",
+    "tonalidad": "Neutro",
+    "colores": [
+      "blanco",
+      "verde",
+      "gris"
+    ],
+    "orientacion": "triptico",
+    "ambiente": "Dormitorio",
+    "estilo": "Minimalista",
+    "emocion": "Armonía",
+    "impacto_visual": "Equilibrado",
+    "tecnica_visual": "Ilustrativa"
+  },
+  {
+    "codigo": "3583",
+    "mas_vendido": false,
+    "imagen": "media/catalogo/3583_PRODUCTO_T_01-a3d98fa0af53-640.webp",
+    "nombre": "Pétalos de profundidad",
+    "categoria": "Botanica",
+    "subcategoria": "Flores",
+    "tonalidad": "Frío",
+    "colores": [
+      "azul",
+      "gris",
+      "blanco"
+    ],
+    "orientacion": "triptico",
+    "ambiente": "Living",
+    "estilo": "Elegante",
+    "emocion": "Elegancia",
+    "impacto_visual": "Protagonista",
+    "tecnica_visual": "Pictórica"
+  },
+  {
+    "codigo": "3584",
+    "mas_vendido": false,
+    "imagen": "media/catalogo/3584_PRODUCTO_T_01-a9f30dd51d1f-640.webp",
+    "nombre": "La pradera que respira",
+    "categoria": "Paisajes",
+    "subcategoria": "Campo",
+    "tonalidad": "Frío",
+    "colores": [
+      "verde",
+      "blanco",
+      "beige"
+    ],
+    "orientacion": "triptico",
+    "ambiente": "Dormitorio",
+    "estilo": "Nórdico",
+    "emocion": "Calma",
+    "impacto_visual": "Equilibrado",
+    "tecnica_visual": "Pictórica"
+  },
+  {
+    "codigo": "3585",
+    "mas_vendido": false,
+    "imagen": "media/catalogo/3585_PRODUCTO_T_01-bb1d938a127a-640.webp",
+    "nombre": "La flor de los sueños",
+    "categoria": "Infantiles",
+    "subcategoria": "General",
+    "tonalidad": "Neutro",
+    "colores": [
+      "blanco",
+      "rosa"
+    ],
+    "orientacion": "triptico",
+    "ambiente": "Infantil/Juvenil",
+    "estilo": "Nórdico",
+    "emocion": "Calma",
+    "impacto_visual": "Suave",
+    "tecnica_visual": "Ilustrativa"
+  },
+  {
+    "codigo": "3586",
+    "mas_vendido": false,
+    "imagen": "media/catalogo/3586_PRODUCTO_T_01-4b1a6028e559-640.webp",
+    "nombre": "Camila y su pequeño jardín",
+    "categoria": "Infantiles",
+    "subcategoria": "General",
+    "tonalidad": "Pastel",
+    "colores": [
+      "beige",
+      "blanco"
+    ],
+    "orientacion": "triptico",
+    "ambiente": "Infantil/Juvenil",
+    "estilo": "Nórdico",
+    "emocion": "Alegría",
+    "impacto_visual": "Equilibrado",
+    "tecnica_visual": "Ilustrativa"
+  },
+  {
+    "codigo": "3587",
+    "mas_vendido": false,
+    "imagen": "media/catalogo/3587_PRODUCTO_T_01-cf6d5f05bb6d-640.webp",
+    "nombre": "Un sol para florecer",
+    "categoria": "Infantiles",
+    "subcategoria": "General",
+    "tonalidad": "Pastel",
+    "colores": [
+      "violeta",
+      "blanco"
+    ],
+    "orientacion": "triptico",
+    "ambiente": "Infantil/Juvenil",
+    "estilo": "Moderno",
+    "emocion": "Alegría",
+    "impacto_visual": "Protagonista",
+    "tecnica_visual": "Ilustrativa"
+  },
+  {
+    "codigo": "3588",
+    "mas_vendido": false,
+    "imagen": "media/catalogo/3588_PRODUCTO_T_01-af3c12681fa9-640.webp",
+    "nombre": "Matilda, un nombre en flor",
+    "categoria": "Infantiles",
+    "subcategoria": "General",
+    "tonalidad": "Cálido",
+    "colores": [
+      "beige",
+      "blanco"
+    ],
+    "orientacion": "triptico",
+    "ambiente": "Infantil/Juvenil",
+    "estilo": "Nórdico",
+    "emocion": "Alegría",
+    "impacto_visual": "Equilibrado",
+    "tecnica_visual": "Ilustrativa"
+  },
+  {
+    "codigo": "3589",
+    "mas_vendido": false,
+    "imagen": "media/catalogo/3589_PRODUCTO_T_01-4198c84cc023-640.webp",
+    "nombre": "Lo que florece adentro",
+    "categoria": "Botanica",
+    "subcategoria": "Flores",
+    "tonalidad": "Blanco y Negro",
+    "colores": [
+      "blanco",
+      "gris"
+    ],
+    "orientacion": "triptico",
+    "ambiente": "Dormitorio",
+    "estilo": "Nórdico",
+    "emocion": "Romanticismo",
+    "impacto_visual": "Suave",
+    "tecnica_visual": "Ilustrativa"
+  },
+  {
+    "codigo": "3590",
+    "mas_vendido": false,
+    "imagen": "media/catalogo/3590_PRODUCTO_T_01-36e6fd0da25e-640.webp",
+    "nombre": "Un nombre entre pétalos",
+    "categoria": "Infantiles",
+    "subcategoria": "General",
+    "tonalidad": "Neutro",
+    "colores": [
+      "gris",
+      "verde",
+      "blanco"
+    ],
+    "orientacion": "triptico",
+    "ambiente": "Infantil/Juvenil",
+    "estilo": "Nórdico",
+    "emocion": "Armonía",
+    "impacto_visual": "Equilibrado",
+    "tecnica_visual": "Ilustrativa"
+  },
+  {
+    "codigo": "3591",
+    "mas_vendido": false,
+    "imagen": "media/catalogo/3591_PRODUCTO_V_01-43b17d2983be-640.webp",
+    "nombre": "La memoria de los pétalos",
+    "categoria": "Botanica",
+    "subcategoria": "Flores",
+    "tonalidad": "Pastel",
+    "colores": [
+      "beige",
+      "ocre"
+    ],
+    "orientacion": "vertical",
+    "ambiente": "Dormitorio",
+    "estilo": "Clásico",
+    "emocion": "Calma",
+    "impacto_visual": "Suave",
+    "tecnica_visual": "Pictórica"
+  },
+  {
+    "codigo": "3592",
+    "mas_vendido": false,
+    "imagen": "media/catalogo/3592_PRODUCTO_H_01-4ea2a29dbf9e-640.webp",
+    "nombre": "La curva de la alegría",
+    "categoria": "Botanica",
+    "subcategoria": "Flores",
+    "tonalidad": "Vibrante",
+    "colores": [
+      "amarillo",
+      "beige",
+      "blanco"
+    ],
+    "orientacion": "horizontal",
+    "ambiente": "Comedor",
+    "estilo": "Moderno",
+    "emocion": "Alegría",
+    "impacto_visual": "Equilibrado",
+    "tecnica_visual": "Ilustrativa"
+  },
+  {
+    "codigo": "3593",
+    "mas_vendido": false,
+    "imagen": "media/catalogo/3593_PRODUCTO_V_01-d47dc5643cab-640.webp",
+    "nombre": "Flores frente a la inmensidad",
+    "categoria": "Paisajes",
+    "subcategoria": "Flores",
+    "tonalidad": "Cálido",
+    "colores": [
+      "marron",
+      "rosa",
+      "naranja"
+    ],
+    "orientacion": "vertical",
+    "ambiente": "Living",
+    "estilo": "Moderno",
+    "emocion": "Inspiración",
+    "impacto_visual": "Protagonista",
+    "tecnica_visual": "Digital/3D"
+  },
+  {
+    "codigo": "3594",
+    "mas_vendido": false,
+    "imagen": "media/catalogo/3594_PRODUCTO_V_01-6af9c7250df8-640.webp",
+    "nombre": "Dos secretos del jardín",
+    "categoria": "Animales",
+    "subcategoria": "Gatos",
+    "tonalidad": "Cálido",
+    "colores": [
+      "amarillo",
+      "verde"
+    ],
+    "orientacion": "vertical",
+    "ambiente": "Infantil/Juvenil",
+    "estilo": "Moderno",
+    "emocion": "Alegría",
+    "impacto_visual": "Protagonista",
+    "tecnica_visual": "Pictórica"
+  },
+  {
+    "codigo": "3595",
+    "mas_vendido": false,
+    "imagen": "media/catalogo/3595_PRODUCTO_V_01-cb1233338b4c-640.webp",
+    "nombre": "El guardián de las flores",
+    "categoria": "Animales",
+    "subcategoria": "Gatos",
+    "tonalidad": "Pastel",
+    "colores": [
+      "beige",
+      "verde"
+    ],
+    "orientacion": "vertical",
+    "ambiente": "Infantil/Juvenil",
+    "estilo": "Boho",
+    "emocion": "Alegría",
+    "impacto_visual": "Equilibrado",
+    "tecnica_visual": "Ilustrativa"
+  },
+  {
+    "codigo": "3596",
+    "mas_vendido": false,
+    "imagen": "media/catalogo/3596_PRODUCTO_H_01-8b129d64f111-640.webp",
+    "nombre": "Conversación de primavera",
+    "categoria": "Botanica",
+    "subcategoria": "Flores",
+    "tonalidad": "Vibrante",
+    "colores": [
+      "amarillo",
+      "beige",
+      "blanco"
+    ],
+    "orientacion": "horizontal",
+    "ambiente": "Cocina",
+    "estilo": "Moderno",
+    "emocion": "Alegría",
+    "impacto_visual": "Equilibrado",
+    "tecnica_visual": "Pictórica"
+  },
+  {
+    "codigo": "3597",
+    "mas_vendido": false,
+    "imagen": "media/catalogo/3597_PRODUCTO_V_01-14f8dd9ac168-640.webp",
+    "nombre": "La pausa del jardín",
+    "categoria": "Botanica",
+    "subcategoria": "Flores",
+    "tonalidad": "Neutro",
+    "colores": [
+      "blanco"
+    ],
+    "orientacion": "vertical",
+    "ambiente": "Pasillo",
+    "estilo": "Minimalista",
+    "emocion": "Calma",
+    "impacto_visual": "Suave",
+    "tecnica_visual": "Ilustrativa"
+  },
+  {
+    "codigo": "3598",
+    "mas_vendido": false,
+    "imagen": "media/catalogo/3598_PRODUCTO_V_01-5f00cec6a14a-640.webp",
+    "nombre": "Un pequeño sol en la pared",
+    "categoria": "Botanica",
+    "subcategoria": "Flores",
+    "tonalidad": "Vibrante",
+    "colores": [
+      "amarillo",
+      "blanco",
+      "beige"
+    ],
+    "orientacion": "vertical",
+    "ambiente": "Comedor",
+    "estilo": "Moderno",
+    "emocion": "Energía",
+    "impacto_visual": "Protagonista",
+    "tecnica_visual": "Pictórica"
   }
 ]

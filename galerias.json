@@ -206839,6 +206839,948 @@
           }
         }
       }
+    ],
+    "3592": [
+      {
+        "etiqueta": "Obra",
+        "variantes": {
+          "160": {
+            "ruta": "media/catalogo/3592_PRODUCTO_H_01-8ce92d5e5dd3-160.webp",
+            "ancho": 160,
+            "bytes": 3182
+          },
+          "640": {
+            "ruta": "media/catalogo/3592_PRODUCTO_H_01-4ea2a29dbf9e-640.webp",
+            "ancho": 640,
+            "bytes": 39094
+          },
+          "1254": {
+            "ruta": "media/catalogo/3592_PRODUCTO_H_01-9bd75202d8cc-1254.webp",
+            "ancho": 1254,
+            "bytes": 169854
+          }
+        }
+      },
+      {
+        "etiqueta": "Ambiente 1",
+        "variantes": {
+          "160": {
+            "ruta": "media/catalogo/3592_AMBIENTE_H_03-96125eaaa637-160.webp",
+            "ancho": 160,
+            "bytes": 4288
+          },
+          "640": {
+            "ruta": "media/catalogo/3592_AMBIENTE_H_03-f9867ada2592-640.webp",
+            "ancho": 640,
+            "bytes": 50822
+          },
+          "1254": {
+            "ruta": "media/catalogo/3592_AMBIENTE_H_03-d2b0f80e533b-1254.webp",
+            "ancho": 1254,
+            "bytes": 199952
+          }
+        }
+      },
+      {
+        "etiqueta": "Ambiente 2",
+        "variantes": {
+          "160": {
+            "ruta": "media/catalogo/3592_AMBIENTE_H_04-0eb2c7d26fda-160.webp",
+            "ancho": 160,
+            "bytes": 3768
+          },
+          "640": {
+            "ruta": "media/catalogo/3592_AMBIENTE_H_04-38c087e66349-640.webp",
+            "ancho": 640,
+            "bytes": 42390
+          },
+          "1254": {
+            "ruta": "media/catalogo/3592_AMBIENTE_H_04-9421261120ac-1254.webp",
+            "ancho": 1254,
+            "bytes": 159950
+          }
+        }
+      },
+      {
+        "etiqueta": "Detalle",
+        "variantes": {
+          "160": {
+            "ruta": "media/catalogo/3592_PRODUCTO_D_01-c4585d87203d-160.webp",
+            "ancho": 160,
+            "bytes": 4178
+          },
+          "640": {
+            "ruta": "media/catalogo/3592_PRODUCTO_D_01-46515a359fb1-640.webp",
+            "ancho": 640,
+            "bytes": 67872
+          },
+          "1254": {
+            "ruta": "media/catalogo/3592_PRODUCTO_D_01-3e50a36c87be-1254.webp",
+            "ancho": 1254,
+            "bytes": 207122
+          }
+        }
+      }
+    ],
+    "3596": [
+      {
+        "etiqueta": "Obra",
+        "variantes": {
+          "160": {
+            "ruta": "media/catalogo/3596_PRODUCTO_H_01-286dbf5fa4e5-160.webp",
+            "ancho": 160,
+            "bytes": 3162
+          },
+          "640": {
+            "ruta": "media/catalogo/3596_PRODUCTO_H_01-8b129d64f111-640.webp",
+            "ancho": 640,
+            "bytes": 37064
+          },
+          "1254": {
+            "ruta": "media/catalogo/3596_PRODUCTO_H_01-11aed9b0fdfa-1254.webp",
+            "ancho": 1254,
+            "bytes": 183642
+          }
+        }
+      },
+      {
+        "etiqueta": "Ambiente 1",
+        "variantes": {
+          "160": {
+            "ruta": "media/catalogo/3596_AMBIENTE_H_03-ec46e9b47107-160.webp",
+            "ancho": 160,
+            "bytes": 4334
+          },
+          "640": {
+            "ruta": "media/catalogo/3596_AMBIENTE_H_03-00d28ed61249-640.webp",
+            "ancho": 640,
+            "bytes": 49450
+          },
+          "1254": {
+            "ruta": "media/catalogo/3596_AMBIENTE_H_03-687fb74a3d66-1254.webp",
+            "ancho": 1254,
+            "bytes": 210290
+          }
+        }
+      },
+      {
+        "etiqueta": "Ambiente 2",
+        "variantes": {
+          "160": {
+            "ruta": "media/catalogo/3596_AMBIENTE_H_04-4b2bda4fdfa9-160.webp",
+            "ancho": 160,
+            "bytes": 3894
+          },
+          "640": {
+            "ruta": "media/catalogo/3596_AMBIENTE_H_04-0397d736ba13-640.webp",
+            "ancho": 640,
+            "bytes": 40920
+          },
+          "1254": {
+            "ruta": "media/catalogo/3596_AMBIENTE_H_04-ff77a5aa0b32-1254.webp",
+            "ancho": 1254,
+            "bytes": 173514
+          }
+        }
+      },
+      {
+        "etiqueta": "Detalle",
+        "variantes": {
+          "160": {
+            "ruta": "media/catalogo/3596_PRODUCTO_D_01-bf4eace6d5bf-160.webp",
+            "ancho": 160,
+            "bytes": 4346
+          },
+          "640": {
+            "ruta": "media/catalogo/3596_PRODUCTO_D_01-c2f71c3bac84-640.webp",
+            "ancho": 640,
+            "bytes": 71266
+          },
+          "1254": {
+            "ruta": "media/catalogo/3596_PRODUCTO_D_01-8028e88a419f-1254.webp",
+            "ancho": 1254,
+            "bytes": 223430
+          }
+        }
+      }
+    ],
+    "3591": [
+      {
+        "etiqueta": "Obra",
+        "variantes": {
+          "160": {
+            "ruta": "media/catalogo/3591_PRODUCTO_V_01-f0283d9ff781-160.webp",
+            "ancho": 160,
+            "bytes": 2078
+          },
+          "640": {
+            "ruta": "media/catalogo/3591_PRODUCTO_V_01-43b17d2983be-640.webp",
+            "ancho": 640,
+            "bytes": 27082
+          },
+          "1254": {
+            "ruta": "media/catalogo/3591_PRODUCTO_V_01-197eb3f48dea-1254.webp",
+            "ancho": 1254,
+            "bytes": 148972
+          }
+        }
+      },
+      {
+        "etiqueta": "Ambiente 1",
+        "variantes": {
+          "160": {
+            "ruta": "media/catalogo/3591_AMBIENTE_V_02-44db7be76c02-160.webp",
+            "ancho": 160,
+            "bytes": 1992
+          },
+          "640": {
+            "ruta": "media/catalogo/3591_AMBIENTE_V_02-60d18d7ecf38-640.webp",
+            "ancho": 640,
+            "bytes": 37778
+          },
+          "1254": {
+            "ruta": "media/catalogo/3591_AMBIENTE_V_02-d240ed857dad-1254.webp",
+            "ancho": 1254,
+            "bytes": 159288
+          }
+        }
+      },
+      {
+        "etiqueta": "Ambiente 2",
+        "variantes": {
+          "160": {
+            "ruta": "media/catalogo/3591_AMBIENTE_V_03-7aff64cbeb5f-160.webp",
+            "ancho": 160,
+            "bytes": 4558
+          },
+          "640": {
+            "ruta": "media/catalogo/3591_AMBIENTE_V_03-57a1ff114181-640.webp",
+            "ancho": 640,
+            "bytes": 39748
+          },
+          "1254": {
+            "ruta": "media/catalogo/3591_AMBIENTE_V_03-bf2cb7629a15-1254.webp",
+            "ancho": 1254,
+            "bytes": 137430
+          }
+        }
+      },
+      {
+        "etiqueta": "Detalle",
+        "variantes": {
+          "160": {
+            "ruta": "media/catalogo/3591_PRODUCTO_D_01-ef16c48a65f1-160.webp",
+            "ancho": 160,
+            "bytes": 3350
+          },
+          "640": {
+            "ruta": "media/catalogo/3591_PRODUCTO_D_01-39141b85d39c-640.webp",
+            "ancho": 640,
+            "bytes": 67026
+          },
+          "1254": {
+            "ruta": "media/catalogo/3591_PRODUCTO_D_01-6e1f7f93a15a-1254.webp",
+            "ancho": 1254,
+            "bytes": 205224
+          }
+        }
+      }
+    ],
+    "3593": [
+      {
+        "etiqueta": "Obra",
+        "variantes": {
+          "160": {
+            "ruta": "media/catalogo/3593_PRODUCTO_V_01-4859206ec5a6-160.webp",
+            "ancho": 160,
+            "bytes": 3262
+          },
+          "640": {
+            "ruta": "media/catalogo/3593_PRODUCTO_V_01-d47dc5643cab-640.webp",
+            "ancho": 640,
+            "bytes": 48578
+          },
+          "1254": {
+            "ruta": "media/catalogo/3593_PRODUCTO_V_01-47c7068510b0-1254.webp",
+            "ancho": 1254,
+            "bytes": 198124
+          }
+        }
+      },
+      {
+        "etiqueta": "Ambiente 1",
+        "variantes": {
+          "160": {
+            "ruta": "media/catalogo/3593_AMBIENTE_V_02-e53f3fc1ae8c-160.webp",
+            "ancho": 160,
+            "bytes": 2958
+          },
+          "640": {
+            "ruta": "media/catalogo/3593_AMBIENTE_V_02-ab92de1dd758-640.webp",
+            "ancho": 640,
+            "bytes": 55294
+          },
+          "1254": {
+            "ruta": "media/catalogo/3593_AMBIENTE_V_02-6d4f39fe20e6-1254.webp",
+            "ancho": 1254,
+            "bytes": 211762
+          }
+        }
+      },
+      {
+        "etiqueta": "Ambiente 2",
+        "variantes": {
+          "160": {
+            "ruta": "media/catalogo/3593_AMBIENTE_V_03-632fda17f58b-160.webp",
+            "ancho": 160,
+            "bytes": 4908
+          },
+          "640": {
+            "ruta": "media/catalogo/3593_AMBIENTE_V_03-30f08f4e8884-640.webp",
+            "ancho": 640,
+            "bytes": 46822
+          },
+          "1254": {
+            "ruta": "media/catalogo/3593_AMBIENTE_V_03-2917e6f38c41-1254.webp",
+            "ancho": 1254,
+            "bytes": 165422
+          }
+        }
+      },
+      {
+        "etiqueta": "Detalle",
+        "variantes": {
+          "160": {
+            "ruta": "media/catalogo/3593_PRODUCTO_D_01-b87163b566c1-160.webp",
+            "ancho": 160,
+            "bytes": 5144
+          },
+          "640": {
+            "ruta": "media/catalogo/3593_PRODUCTO_D_01-748a41b5e06e-640.webp",
+            "ancho": 640,
+            "bytes": 72858
+          },
+          "1254": {
+            "ruta": "media/catalogo/3593_PRODUCTO_D_01-66e88c2a0c5a-1254.webp",
+            "ancho": 1254,
+            "bytes": 219504
+          }
+        }
+      }
+    ],
+    "3594": [
+      {
+        "etiqueta": "Obra",
+        "variantes": {
+          "160": {
+            "ruta": "media/catalogo/3594_PRODUCTO_V_01-dcc7206988c8-160.webp",
+            "ancho": 160,
+            "bytes": 4340
+          },
+          "640": {
+            "ruta": "media/catalogo/3594_PRODUCTO_V_01-6af9c7250df8-640.webp",
+            "ancho": 640,
+            "bytes": 51974
+          },
+          "1254": {
+            "ruta": "media/catalogo/3594_PRODUCTO_V_01-01c1a07be393-1254.webp",
+            "ancho": 1254,
+            "bytes": 210292
+          }
+        }
+      },
+      {
+        "etiqueta": "Ambiente 1",
+        "variantes": {
+          "160": {
+            "ruta": "media/catalogo/3594_AMBIENTE_V_02-7e8d88bc5840-160.webp",
+            "ancho": 160,
+            "bytes": 3540
+          },
+          "640": {
+            "ruta": "media/catalogo/3594_AMBIENTE_V_02-de47b62f692b-640.webp",
+            "ancho": 640,
+            "bytes": 58492
+          },
+          "1254": {
+            "ruta": "media/catalogo/3594_AMBIENTE_V_02-51f8945388e8-1254.webp",
+            "ancho": 1254,
+            "bytes": 224332
+          }
+        }
+      },
+      {
+        "etiqueta": "Ambiente 2",
+        "variantes": {
+          "160": {
+            "ruta": "media/catalogo/3594_AMBIENTE_V_03-2fe3b9001622-160.webp",
+            "ancho": 160,
+            "bytes": 5192
+          },
+          "640": {
+            "ruta": "media/catalogo/3594_AMBIENTE_V_03-cd0ea52a8765-640.webp",
+            "ancho": 640,
+            "bytes": 49442
+          },
+          "1254": {
+            "ruta": "media/catalogo/3594_AMBIENTE_V_03-6e04d97c8469-1254.webp",
+            "ancho": 1254,
+            "bytes": 171238
+          }
+        }
+      },
+      {
+        "etiqueta": "Detalle",
+        "variantes": {
+          "160": {
+            "ruta": "media/catalogo/3594_PRODUCTO_D_01-4a2b2cdf578c-160.webp",
+            "ancho": 160,
+            "bytes": 5728
+          },
+          "640": {
+            "ruta": "media/catalogo/3594_PRODUCTO_D_01-0d81567cbd21-640.webp",
+            "ancho": 640,
+            "bytes": 89078
+          },
+          "1254": {
+            "ruta": "media/catalogo/3594_PRODUCTO_D_01-9de400d7ab63-1254.webp",
+            "ancho": 1254,
+            "bytes": 276766
+          }
+        }
+      }
+    ],
+    "3595": [
+      {
+        "etiqueta": "Obra",
+        "variantes": {
+          "160": {
+            "ruta": "media/catalogo/3595_PRODUCTO_V_01-94bcdce7b083-160.webp",
+            "ancho": 160,
+            "bytes": 4232
+          },
+          "640": {
+            "ruta": "media/catalogo/3595_PRODUCTO_V_01-cb1233338b4c-640.webp",
+            "ancho": 640,
+            "bytes": 53188
+          },
+          "1254": {
+            "ruta": "media/catalogo/3595_PRODUCTO_V_01-fb4ce6f6bc6e-1254.webp",
+            "ancho": 1254,
+            "bytes": 210950
+          }
+        }
+      },
+      {
+        "etiqueta": "Ambiente 1",
+        "variantes": {
+          "160": {
+            "ruta": "media/catalogo/3595_AMBIENTE_V_02-54ef0946e123-160.webp",
+            "ancho": 160,
+            "bytes": 3386
+          },
+          "640": {
+            "ruta": "media/catalogo/3595_AMBIENTE_V_02-ea07b6f4236b-640.webp",
+            "ancho": 640,
+            "bytes": 60004
+          },
+          "1254": {
+            "ruta": "media/catalogo/3595_AMBIENTE_V_02-c1cb5feec347-1254.webp",
+            "ancho": 1254,
+            "bytes": 222754
+          }
+        }
+      },
+      {
+        "etiqueta": "Ambiente 2",
+        "variantes": {
+          "160": {
+            "ruta": "media/catalogo/3595_AMBIENTE_V_03-e217444e8a8a-160.webp",
+            "ancho": 160,
+            "bytes": 5114
+          },
+          "640": {
+            "ruta": "media/catalogo/3595_AMBIENTE_V_03-12d487329886-640.webp",
+            "ancho": 640,
+            "bytes": 49476
+          },
+          "1254": {
+            "ruta": "media/catalogo/3595_AMBIENTE_V_03-7b6c65fa1d4d-1254.webp",
+            "ancho": 1254,
+            "bytes": 168994
+          }
+        }
+      },
+      {
+        "etiqueta": "Detalle",
+        "variantes": {
+          "160": {
+            "ruta": "media/catalogo/3595_PRODUCTO_D_01-0c53bd3c0b56-160.webp",
+            "ancho": 160,
+            "bytes": 6796
+          },
+          "640": {
+            "ruta": "media/catalogo/3595_PRODUCTO_D_01-3224c18ae7b0-640.webp",
+            "ancho": 640,
+            "bytes": 90652
+          },
+          "1254": {
+            "ruta": "media/catalogo/3595_PRODUCTO_D_01-c8aedf8bddcb-1254.webp",
+            "ancho": 1254,
+            "bytes": 275576
+          }
+        }
+      }
+    ],
+    "3597": [
+      {
+        "etiqueta": "Obra",
+        "variantes": {
+          "160": {
+            "ruta": "media/catalogo/3597_PRODUCTO_V_01-4fda460d2e33-160.webp",
+            "ancho": 160,
+            "bytes": 1300
+          },
+          "640": {
+            "ruta": "media/catalogo/3597_PRODUCTO_V_01-14f8dd9ac168-640.webp",
+            "ancho": 640,
+            "bytes": 14002
+          },
+          "1254": {
+            "ruta": "media/catalogo/3597_PRODUCTO_V_01-e32a71df3562-1254.webp",
+            "ancho": 1254,
+            "bytes": 92022
+          }
+        }
+      },
+      {
+        "etiqueta": "Ambiente 1",
+        "variantes": {
+          "160": {
+            "ruta": "media/catalogo/3597_AMBIENTE_V_02-937d9e231758-160.webp",
+            "ancho": 160,
+            "bytes": 1684
+          },
+          "640": {
+            "ruta": "media/catalogo/3597_AMBIENTE_V_02-aa1bb2f4597d-640.webp",
+            "ancho": 640,
+            "bytes": 29280
+          },
+          "1254": {
+            "ruta": "media/catalogo/3597_AMBIENTE_V_02-6ca2f8c1ac8c-1254.webp",
+            "ancho": 1254,
+            "bytes": 113888
+          }
+        }
+      },
+      {
+        "etiqueta": "Ambiente 2",
+        "variantes": {
+          "160": {
+            "ruta": "media/catalogo/3597_AMBIENTE_V_03-8ba2c02d29e6-160.webp",
+            "ancho": 160,
+            "bytes": 4424
+          },
+          "640": {
+            "ruta": "media/catalogo/3597_AMBIENTE_V_03-a3eaa85942d1-640.webp",
+            "ancho": 640,
+            "bytes": 36618
+          },
+          "1254": {
+            "ruta": "media/catalogo/3597_AMBIENTE_V_03-6228a9d9e9c1-1254.webp",
+            "ancho": 1254,
+            "bytes": 110204
+          }
+        }
+      },
+      {
+        "etiqueta": "Detalle",
+        "variantes": {
+          "160": {
+            "ruta": "media/catalogo/3597_PRODUCTO_D_01-dbf2ce1d5336-160.webp",
+            "ancho": 160,
+            "bytes": 2680
+          },
+          "640": {
+            "ruta": "media/catalogo/3597_PRODUCTO_D_01-ee647831c599-640.webp",
+            "ancho": 640,
+            "bytes": 57730
+          },
+          "1254": {
+            "ruta": "media/catalogo/3597_PRODUCTO_D_01-32f3aac1ef5b-1254.webp",
+            "ancho": 1254,
+            "bytes": 168326
+          }
+        }
+      }
+    ],
+    "3598": [
+      {
+        "etiqueta": "Obra",
+        "variantes": {
+          "160": {
+            "ruta": "media/catalogo/3598_PRODUCTO_V_01-809616285a54-160.webp",
+            "ancho": 160,
+            "bytes": 1560
+          },
+          "640": {
+            "ruta": "media/catalogo/3598_PRODUCTO_V_01-5f00cec6a14a-640.webp",
+            "ancho": 640,
+            "bytes": 22612
+          },
+          "1254": {
+            "ruta": "media/catalogo/3598_PRODUCTO_V_01-bb9275775bda-1254.webp",
+            "ancho": 1254,
+            "bytes": 138040
+          }
+        }
+      },
+      {
+        "etiqueta": "Ambiente 1",
+        "variantes": {
+          "160": {
+            "ruta": "media/catalogo/3598_AMBIENTE_V_02-161737e6fef8-160.webp",
+            "ancho": 160,
+            "bytes": 1848
+          },
+          "640": {
+            "ruta": "media/catalogo/3598_AMBIENTE_V_02-e456f8a130b3-640.webp",
+            "ancho": 640,
+            "bytes": 34846
+          },
+          "1254": {
+            "ruta": "media/catalogo/3598_AMBIENTE_V_02-6f99c381a810-1254.webp",
+            "ancho": 1254,
+            "bytes": 150302
+          }
+        }
+      },
+      {
+        "etiqueta": "Ambiente 2",
+        "variantes": {
+          "160": {
+            "ruta": "media/catalogo/3598_AMBIENTE_V_03-4e2903b40d47-160.webp",
+            "ancho": 160,
+            "bytes": 4556
+          },
+          "640": {
+            "ruta": "media/catalogo/3598_AMBIENTE_V_03-f0c170ec2f1b-640.webp",
+            "ancho": 640,
+            "bytes": 37916
+          },
+          "1254": {
+            "ruta": "media/catalogo/3598_AMBIENTE_V_03-ed5006f4ace5-1254.webp",
+            "ancho": 1254,
+            "bytes": 134206
+          }
+        }
+      },
+      {
+        "etiqueta": "Detalle",
+        "variantes": {
+          "160": {
+            "ruta": "media/catalogo/3598_PRODUCTO_D_01-3fe2c1c84a83-160.webp",
+            "ancho": 160,
+            "bytes": 3964
+          },
+          "640": {
+            "ruta": "media/catalogo/3598_PRODUCTO_D_01-b60acb4b2c32-640.webp",
+            "ancho": 640,
+            "bytes": 72190
+          },
+          "1254": {
+            "ruta": "media/catalogo/3598_PRODUCTO_D_01-cac21f8635d3-1254.webp",
+            "ancho": 1254,
+            "bytes": 228274
+          }
+        }
+      }
+    ],
+    "3578": [
+      {
+        "etiqueta": "Tríptico",
+        "variantes": {
+          "160": {
+            "ruta": "media/catalogo/3578_PRODUCTO_T_01-9a0e69501c21-160.webp",
+            "ancho": 160,
+            "bytes": 3370
+          },
+          "640": {
+            "ruta": "media/catalogo/3578_PRODUCTO_T_01-9540878249d6-640.webp",
+            "ancho": 640,
+            "bytes": 35154
+          },
+          "1254": {
+            "ruta": "media/catalogo/3578_PRODUCTO_T_01-aa2e5c6a8212-1254.webp",
+            "ancho": 1254,
+            "bytes": 172130
+          }
+        }
+      }
+    ],
+    "3579": [
+      {
+        "etiqueta": "Tríptico",
+        "variantes": {
+          "160": {
+            "ruta": "media/catalogo/3579_PRODUCTO_T_01-84017e625252-160.webp",
+            "ancho": 160,
+            "bytes": 3282
+          },
+          "640": {
+            "ruta": "media/catalogo/3579_PRODUCTO_T_01-75d673b34437-640.webp",
+            "ancho": 640,
+            "bytes": 31056
+          },
+          "1254": {
+            "ruta": "media/catalogo/3579_PRODUCTO_T_01-bd3389cfc890-1254.webp",
+            "ancho": 1254,
+            "bytes": 144820
+          }
+        }
+      }
+    ],
+    "3580": [
+      {
+        "etiqueta": "Tríptico",
+        "variantes": {
+          "160": {
+            "ruta": "media/catalogo/3580_PRODUCTO_T_01-cf48abc48183-160.webp",
+            "ancho": 160,
+            "bytes": 3110
+          },
+          "640": {
+            "ruta": "media/catalogo/3580_PRODUCTO_T_01-a52899c04ed2-640.webp",
+            "ancho": 640,
+            "bytes": 23914
+          },
+          "1254": {
+            "ruta": "media/catalogo/3580_PRODUCTO_T_01-5f407b413016-1254.webp",
+            "ancho": 1254,
+            "bytes": 110100
+          }
+        }
+      }
+    ],
+    "3581": [
+      {
+        "etiqueta": "Tríptico",
+        "variantes": {
+          "160": {
+            "ruta": "media/catalogo/3581_PRODUCTO_T_01-29f1f739c1f1-160.webp",
+            "ancho": 160,
+            "bytes": 2440
+          },
+          "640": {
+            "ruta": "media/catalogo/3581_PRODUCTO_T_01-3bd73ca1c006-640.webp",
+            "ancho": 640,
+            "bytes": 24736
+          },
+          "1254": {
+            "ruta": "media/catalogo/3581_PRODUCTO_T_01-d3d8874d72fb-1254.webp",
+            "ancho": 1254,
+            "bytes": 121952
+          }
+        }
+      }
+    ],
+    "3582": [
+      {
+        "etiqueta": "Tríptico",
+        "variantes": {
+          "160": {
+            "ruta": "media/catalogo/3582_PRODUCTO_T_01-cd3b6e14e841-160.webp",
+            "ancho": 160,
+            "bytes": 2532
+          },
+          "640": {
+            "ruta": "media/catalogo/3582_PRODUCTO_T_01-e8b109b7c82b-640.webp",
+            "ancho": 640,
+            "bytes": 25742
+          },
+          "1254": {
+            "ruta": "media/catalogo/3582_PRODUCTO_T_01-a8568d65a424-1254.webp",
+            "ancho": 1254,
+            "bytes": 114250
+          }
+        }
+      }
+    ],
+    "3583": [
+      {
+        "etiqueta": "Tríptico",
+        "variantes": {
+          "160": {
+            "ruta": "media/catalogo/3583_PRODUCTO_T_01-49d99e9ead64-160.webp",
+            "ancho": 160,
+            "bytes": 2932
+          },
+          "640": {
+            "ruta": "media/catalogo/3583_PRODUCTO_T_01-a3d98fa0af53-640.webp",
+            "ancho": 640,
+            "bytes": 27656
+          },
+          "1254": {
+            "ruta": "media/catalogo/3583_PRODUCTO_T_01-4e01da9bc272-1254.webp",
+            "ancho": 1254,
+            "bytes": 127442
+          }
+        }
+      }
+    ],
+    "3584": [
+      {
+        "etiqueta": "Tríptico",
+        "variantes": {
+          "160": {
+            "ruta": "media/catalogo/3584_PRODUCTO_T_01-56788debf3bb-160.webp",
+            "ancho": 160,
+            "bytes": 2894
+          },
+          "640": {
+            "ruta": "media/catalogo/3584_PRODUCTO_T_01-a9f30dd51d1f-640.webp",
+            "ancho": 640,
+            "bytes": 37284
+          },
+          "1254": {
+            "ruta": "media/catalogo/3584_PRODUCTO_T_01-72cc9a76bf96-1254.webp",
+            "ancho": 1254,
+            "bytes": 160832
+          }
+        }
+      }
+    ],
+    "3585": [
+      {
+        "etiqueta": "Tríptico",
+        "variantes": {
+          "160": {
+            "ruta": "media/catalogo/3585_PRODUCTO_T_01-94c036b7032b-160.webp",
+            "ancho": 160,
+            "bytes": 1966
+          },
+          "640": {
+            "ruta": "media/catalogo/3585_PRODUCTO_T_01-bb1d938a127a-640.webp",
+            "ancho": 640,
+            "bytes": 18898
+          },
+          "1254": {
+            "ruta": "media/catalogo/3585_PRODUCTO_T_01-425177f43ac1-1254.webp",
+            "ancho": 1254,
+            "bytes": 89410
+          }
+        }
+      }
+    ],
+    "3586": [
+      {
+        "etiqueta": "Tríptico",
+        "variantes": {
+          "160": {
+            "ruta": "media/catalogo/3586_PRODUCTO_T_01-e2342af5373d-160.webp",
+            "ancho": 160,
+            "bytes": 2044
+          },
+          "640": {
+            "ruta": "media/catalogo/3586_PRODUCTO_T_01-4b1a6028e559-640.webp",
+            "ancho": 640,
+            "bytes": 16198
+          },
+          "1254": {
+            "ruta": "media/catalogo/3586_PRODUCTO_T_01-5fd2c1013e89-1254.webp",
+            "ancho": 1254,
+            "bytes": 64600
+          }
+        }
+      }
+    ],
+    "3587": [
+      {
+        "etiqueta": "Tríptico",
+        "variantes": {
+          "160": {
+            "ruta": "media/catalogo/3587_PRODUCTO_T_01-2e2e3fda099e-160.webp",
+            "ancho": 160,
+            "bytes": 2968
+          },
+          "640": {
+            "ruta": "media/catalogo/3587_PRODUCTO_T_01-cf6d5f05bb6d-640.webp",
+            "ancho": 640,
+            "bytes": 25866
+          },
+          "1254": {
+            "ruta": "media/catalogo/3587_PRODUCTO_T_01-0647c5d2bd13-1254.webp",
+            "ancho": 1254,
+            "bytes": 89744
+          }
+        }
+      }
+    ],
+    "3588": [
+      {
+        "etiqueta": "Tríptico",
+        "variantes": {
+          "160": {
+            "ruta": "media/catalogo/3588_PRODUCTO_T_01-803689bf3f01-160.webp",
+            "ancho": 160,
+            "bytes": 3158
+          },
+          "640": {
+            "ruta": "media/catalogo/3588_PRODUCTO_T_01-af3c12681fa9-640.webp",
+            "ancho": 640,
+            "bytes": 28492
+          },
+          "1254": {
+            "ruta": "media/catalogo/3588_PRODUCTO_T_01-36f022a2180f-1254.webp",
+            "ancho": 1254,
+            "bytes": 91928
+          }
+        }
+      }
+    ],
+    "3589": [
+      {
+        "etiqueta": "Tríptico",
+        "variantes": {
+          "160": {
+            "ruta": "media/catalogo/3589_PRODUCTO_T_01-5749c18f608d-160.webp",
+            "ancho": 160,
+            "bytes": 1738
+          },
+          "640": {
+            "ruta": "media/catalogo/3589_PRODUCTO_T_01-4198c84cc023-640.webp",
+            "ancho": 640,
+            "bytes": 17694
+          },
+          "1254": {
+            "ruta": "media/catalogo/3589_PRODUCTO_T_01-04809532d91a-1254.webp",
+            "ancho": 1254,
+            "bytes": 79984
+          }
+        }
+      }
+    ],
+    "3590": [
+      {
+        "etiqueta": "Tríptico",
+        "variantes": {
+          "160": {
+            "ruta": "media/catalogo/3590_PRODUCTO_T_01-f2d87cce5963-160.webp",
+            "ancho": 160,
+            "bytes": 2022
+          },
+          "640": {
+            "ruta": "media/catalogo/3590_PRODUCTO_T_01-36e6fd0da25e-640.webp",
+            "ancho": 640,
+            "bytes": 17050
+          },
+          "1254": {
+            "ruta": "media/catalogo/3590_PRODUCTO_T_01-73291a75190e-1254.webp",
+            "ancho": 1254,
+            "bytes": 70786
+          }
+        }
+      }
     ]
   }
 }
