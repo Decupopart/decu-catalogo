@@ -41570,5 +41570,24 @@
     "emocion": "Energía",
     "impacto_visual": "Protagonista",
     "tecnica_visual": "Pictórica"
+  },
+  {
+    "codigo": "3599",
+    "mas_vendido": false,
+    "imagen": "media/catalogo/3599_PRODUCTO_T_01-4dae91aca193-640.webp",
+    "nombre": "Bruma entre juncos",
+    "categoria": "Paisajes",
+    "subcategoria": "Montañas",
+    "tonalidad": "Pastel",
+    "colores": [
+      "rosa",
+      "rojo"
+    ],
+    "orientacion": "triptico",
+    "ambiente": "Dormitorio",
+    "estilo": "Clásico",
+    "emocion": "Calma",
+    "impacto_visual": "Suave",
+    "tecnica_visual": "Pictórica"
   }
 ]
