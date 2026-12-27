@@ -25858,5 +25858,32 @@
     "alto_cm": 60,
     "profundidad_cm": 2.5,
     "piezas": 3
+  },
+  "3602": {
+    "modelo": "https://wild-cake-b28f.pablomolina2956.workers.dev/3602.glb",
+    "poster": "https://wild-cake-b28f.pablomolina2956.workers.dev/3602-poster.jpg",
+    "qr": "https://wild-cake-b28f.pablomolina2956.workers.dev/3602-qr.png",
+    "ancho_cm": 70,
+    "alto_cm": 120,
+    "profundidad_cm": 2.5,
+    "piezas": 1
+  },
+  "3603": {
+    "modelo": "https://wild-cake-b28f.pablomolina2956.workers.dev/3603.glb",
+    "poster": "https://wild-cake-b28f.pablomolina2956.workers.dev/3603-poster.jpg",
+    "qr": "https://wild-cake-b28f.pablomolina2956.workers.dev/3603-qr.png",
+    "ancho_cm": 83,
+    "alto_cm": 60,
+    "profundidad_cm": 2.5,
+    "piezas": 2
+  },
+  "3604": {
+    "modelo": "https://wild-cake-b28f.pablomolina2956.workers.dev/3604.glb",
+    "poster": "https://wild-cake-b28f.pablomolina2956.workers.dev/3604-poster.jpg",
+    "qr": "https://wild-cake-b28f.pablomolina2956.workers.dev/3604-qr.png",
+    "ancho_cm": 126,
+    "alto_cm": 60,
+    "profundidad_cm": 2.5,
+    "piezas": 3
   }
 }

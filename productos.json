@@ -41589,5 +41589,65 @@
     "emocion": "Calma",
     "impacto_visual": "Suave",
     "tecnica_visual": "Pictórica"
+  },
+  {
+    "codigo": "3602",
+    "mas_vendido": false,
+    "imagen": "media/catalogo/3602_PRODUCTO_V_01-5911c93efa68-640.webp",
+    "nombre": "Lomos en flor",
+    "categoria": "Tematico",
+    "subcategoria": "Libros",
+    "tonalidad": "Pastel",
+    "colores": [
+      "beige",
+      "marron",
+      "ocre"
+    ],
+    "orientacion": "vertical",
+    "ambiente": "Oficina",
+    "estilo": "Clásico",
+    "emocion": "Inspiración",
+    "impacto_visual": "Equilibrado",
+    "tecnica_visual": "Ilustrativa"
+  },
+  {
+    "codigo": "3603",
+    "mas_vendido": false,
+    "imagen": "media/catalogo/3603_PRODUCTO_D_01-4a0a01587f44-640.webp",
+    "nombre": "Panes y peces",
+    "categoria": "Tematico",
+    "subcategoria": "Gastronomia",
+    "tonalidad": "Frío",
+    "colores": [
+      "beige",
+      "azul",
+      "gris"
+    ],
+    "orientacion": "diptico",
+    "ambiente": "Cocina",
+    "estilo": "Minimalista",
+    "emocion": "Armonía",
+    "impacto_visual": "Equilibrado",
+    "tecnica_visual": "Ilustrativa"
+  },
+  {
+    "codigo": "3604",
+    "mas_vendido": false,
+    "imagen": "media/catalogo/3604_PRODUCTO_T_01-d96ad7c9eac6-640.webp",
+    "nombre": "Arcos y contrapuntos",
+    "categoria": "Abstracto",
+    "subcategoria": "General",
+    "tonalidad": "Cálido",
+    "colores": [
+      "beige",
+      "naranja",
+      "blanco"
+    ],
+    "orientacion": "triptico",
+    "ambiente": "Living",
+    "estilo": "Moderno",
+    "emocion": "Energía",
+    "impacto_visual": "Protagonista",
+    "tecnica_visual": "Abstracta"
   }
 ]
