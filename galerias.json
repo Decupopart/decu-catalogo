@@ -207891,19 +207891,19 @@
         "etiqueta": "Obra",
         "variantes": {
           "160": {
-            "ruta": "media/catalogo/3603_PRODUCTO_D_01-388ee83a3c04-160.webp",
+            "ruta": "media/catalogo/3603_PRODUCTO_D_01-ef1091344d3b-160.webp",
             "ancho": 160,
-            "bytes": 1600
+            "bytes": 1562
           },
           "640": {
-            "ruta": "media/catalogo/3603_PRODUCTO_D_01-9f8c817f0cad-640.webp",
+            "ruta": "media/catalogo/3603_PRODUCTO_D_01-0acd47b55d6c-640.webp",
             "ancho": 640,
-            "bytes": 13100
+            "bytes": 12906
           },
           "1254": {
-            "ruta": "media/catalogo/3603_PRODUCTO_D_01-5494df1bfffc-1254.webp",
+            "ruta": "media/catalogo/3603_PRODUCTO_D_01-33bb1bbc238a-1254.webp",
             "ancho": 1254,
-            "bytes": 75634
+            "bytes": 74764
           }
         }
       },
@@ -207911,19 +207911,19 @@
         "etiqueta": "Ambiente 1",
         "variantes": {
           "160": {
-            "ruta": "media/catalogo/3603_AMBIENTE_D_01-2d5490319662-160.webp",
+            "ruta": "media/catalogo/3603_AMBIENTE_D_01-999eae3c1258-160.webp",
             "ancho": 160,
-            "bytes": 3594
+            "bytes": 3460
           },
           "640": {
-            "ruta": "media/catalogo/3603_AMBIENTE_D_01-45e21d5023ce-640.webp",
+            "ruta": "media/catalogo/3603_AMBIENTE_D_01-3a6fe8e09b46-640.webp",
             "ancho": 640,
-            "bytes": 42452
+            "bytes": 40300
           },
           "1254": {
-            "ruta": "media/catalogo/3603_AMBIENTE_D_01-12cd078c2776-1254.webp",
+            "ruta": "media/catalogo/3603_AMBIENTE_D_01-868000a61c36-1254.webp",
             "ancho": 1254,
-            "bytes": 176366
+            "bytes": 184158
           }
         }
       },
@@ -207931,19 +207931,19 @@
         "etiqueta": "Ambiente 2",
         "variantes": {
           "160": {
-            "ruta": "media/catalogo/3603_AMBIENTE_D_02-11590c01cbe4-160.webp",
+            "ruta": "media/catalogo/3603_AMBIENTE_D_02-a4bac1207329-160.webp",
             "ancho": 160,
-            "bytes": 3052
+            "bytes": 2982
           },
           "640": {
-            "ruta": "media/catalogo/3603_AMBIENTE_D_02-4345fdacbfd9-640.webp",
+            "ruta": "media/catalogo/3603_AMBIENTE_D_02-576f2c8331f4-640.webp",
             "ancho": 640,
-            "bytes": 33482
+            "bytes": 33244
           },
           "1254": {
-            "ruta": "media/catalogo/3603_AMBIENTE_D_02-83c95112dbf3-1254.webp",
+            "ruta": "media/catalogo/3603_AMBIENTE_D_02-1e332dcec037-1254.webp",
             "ancho": 1254,
-            "bytes": 139744
+            "bytes": 149124
           }
         }
       },
