@@ -208248,7 +208248,7 @@
         }
       },
       {
-        "etiqueta": "Ambiente 1",
+        "etiqueta": "Living",
         "variantes": {
           "160": {
             "ruta": "media/catalogo/3603_AMBIENTE_D_01-248ea582a419-160.webp",
@@ -208268,7 +208268,27 @@
         }
       },
       {
-        "etiqueta": "Ambiente 2",
+        "etiqueta": "Comedor",
+        "variantes": {
+          "160": {
+            "ruta": "media/catalogo/3603_AMBIENTE_D_03-5078fc16b080-160.webp",
+            "ancho": 160,
+            "bytes": 2896
+          },
+          "640": {
+            "ruta": "media/catalogo/3603_AMBIENTE_D_03-3c4c052b822b-640.webp",
+            "ancho": 640,
+            "bytes": 44374
+          },
+          "1254": {
+            "ruta": "media/catalogo/3603_AMBIENTE_D_03-8dcbba8d3f56-1254.webp",
+            "ancho": 1254,
+            "bytes": 224558
+          }
+        }
+      },
+      {
+        "etiqueta": "Dormitorio",
         "variantes": {
           "160": {
             "ruta": "media/catalogo/3603_AMBIENTE_D_02-a4bac1207329-160.webp",
