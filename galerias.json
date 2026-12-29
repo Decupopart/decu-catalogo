@@ -208231,19 +208231,19 @@
         "etiqueta": "Obra",
         "variantes": {
           "160": {
-            "ruta": "media/catalogo/3603_PRODUCTO_D_01-ef1091344d3b-160.webp",
+            "ruta": "media/catalogo/3603_PRODUCTO_D_01-abc3588f644b-160.webp",
             "ancho": 160,
-            "bytes": 1562
+            "bytes": 1784
           },
           "640": {
-            "ruta": "media/catalogo/3603_PRODUCTO_D_01-0acd47b55d6c-640.webp",
+            "ruta": "media/catalogo/3603_PRODUCTO_D_01-f0ee5c33ad0b-640.webp",
             "ancho": 640,
-            "bytes": 12906
+            "bytes": 14294
           },
           "1254": {
-            "ruta": "media/catalogo/3603_PRODUCTO_D_01-33bb1bbc238a-1254.webp",
+            "ruta": "media/catalogo/3603_PRODUCTO_D_01-2f49e5cd8c5a-1254.webp",
             "ancho": 1254,
-            "bytes": 74764
+            "bytes": 77420
           }
         }
       },
