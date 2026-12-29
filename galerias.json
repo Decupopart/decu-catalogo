@@ -207911,19 +207911,19 @@
         "etiqueta": "Ambiente 1",
         "variantes": {
           "160": {
-            "ruta": "media/catalogo/3603_AMBIENTE_D_01-999eae3c1258-160.webp",
+            "ruta": "media/catalogo/3603_AMBIENTE_D_01-248ea582a419-160.webp",
             "ancho": 160,
-            "bytes": 3460
+            "bytes": 2258
           },
           "640": {
-            "ruta": "media/catalogo/3603_AMBIENTE_D_01-3a6fe8e09b46-640.webp",
+            "ruta": "media/catalogo/3603_AMBIENTE_D_01-27c51bf51b25-640.webp",
             "ancho": 640,
-            "bytes": 40300
+            "bytes": 30030
           },
           "1254": {
-            "ruta": "media/catalogo/3603_AMBIENTE_D_01-868000a61c36-1254.webp",
+            "ruta": "media/catalogo/3603_AMBIENTE_D_01-dbf833b67adb-1254.webp",
             "ancho": 1254,
-            "bytes": 184158
+            "bytes": 177886
           }
         }
       },
