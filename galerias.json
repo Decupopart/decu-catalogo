@@ -213449,6 +213449,108 @@
           }
         }
       }
+    ],
+    "3605": [
+      {
+        "etiqueta": "Obra",
+        "variantes": {
+          "160": {
+            "ruta": "media/catalogo/3605_PRODUCTO_D_01-5ffd6b1a89b5-160.webp",
+            "ancho": 160,
+            "bytes": 1240
+          },
+          "640": {
+            "ruta": "media/catalogo/3605_PRODUCTO_D_01-7007a6e821e6-640.webp",
+            "ancho": 640,
+            "bytes": 23344
+          },
+          "1254": {
+            "ruta": "media/catalogo/3605_PRODUCTO_D_01-7b77212679e4-1254.webp",
+            "ancho": 1254,
+            "bytes": 220934
+          }
+        }
+      },
+      {
+        "etiqueta": "Living",
+        "variantes": {
+          "160": {
+            "ruta": "media/catalogo/3605_AMBIENTE_D_01-30d3176f271c-160.webp",
+            "ancho": 160,
+            "bytes": 1988
+          },
+          "640": {
+            "ruta": "media/catalogo/3605_AMBIENTE_D_01-ef08d848e922-640.webp",
+            "ancho": 640,
+            "bytes": 27808
+          },
+          "1254": {
+            "ruta": "media/catalogo/3605_AMBIENTE_D_01-d32710100a23-1254.webp",
+            "ancho": 1254,
+            "bytes": 196688
+          }
+        }
+      },
+      {
+        "etiqueta": "Comedor",
+        "variantes": {
+          "160": {
+            "ruta": "media/catalogo/3605_AMBIENTE_D_03-94e9245171fb-160.webp",
+            "ancho": 160,
+            "bytes": 2708
+          },
+          "640": {
+            "ruta": "media/catalogo/3605_AMBIENTE_D_03-483f3a8428ba-640.webp",
+            "ancho": 640,
+            "bytes": 42630
+          },
+          "1254": {
+            "ruta": "media/catalogo/3605_AMBIENTE_D_03-5c7efa88574d-1254.webp",
+            "ancho": 1254,
+            "bytes": 239502
+          }
+        }
+      },
+      {
+        "etiqueta": "Dormitorio",
+        "variantes": {
+          "160": {
+            "ruta": "media/catalogo/3605_AMBIENTE_D_02-5ff7fe6228f5-160.webp",
+            "ancho": 160,
+            "bytes": 2892
+          },
+          "640": {
+            "ruta": "media/catalogo/3605_AMBIENTE_D_02-860e68c669fb-640.webp",
+            "ancho": 640,
+            "bytes": 31554
+          },
+          "1254": {
+            "ruta": "media/catalogo/3605_AMBIENTE_D_02-209d29ac0d49-1254.webp",
+            "ancho": 1254,
+            "bytes": 158330
+          }
+        }
+      },
+      {
+        "etiqueta": "Detalle",
+        "variantes": {
+          "160": {
+            "ruta": "media/catalogo/3605_DETALLE_D_01-3e66c4a683ea-160.webp",
+            "ancho": 160,
+            "bytes": 3922
+          },
+          "640": {
+            "ruta": "media/catalogo/3605_DETALLE_D_01-5150fe7713c0-640.webp",
+            "ancho": 640,
+            "bytes": 70742
+          },
+          "1254": {
+            "ruta": "media/catalogo/3605_DETALLE_D_01-27b73b823b27-1254.webp",
+            "ancho": 1254,
+            "bytes": 273362
+          }
+        }
+      }
     ]
   }
 }

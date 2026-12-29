@@ -41649,5 +41649,25 @@
     "emocion": "Energía",
     "impacto_visual": "Protagonista",
     "tecnica_visual": "Abstracta"
+  },
+  {
+    "codigo": "3605",
+    "mas_vendido": false,
+    "imagen": "media/catalogo/3605_PRODUCTO_D_01-7007a6e821e6-640.webp",
+    "nombre": "Mariposa en espejo",
+    "categoria": "Animales",
+    "subcategoria": "Mariposas",
+    "tonalidad": "Frío",
+    "colores": [
+      "verde",
+      "beige",
+      "gris"
+    ],
+    "orientacion": "diptico",
+    "ambiente": "Dormitorio",
+    "estilo": "Minimalista",
+    "emocion": "Armonía",
+    "impacto_visual": "Equilibrado",
+    "tecnica_visual": "Ilustrativa"
   }
 ]
