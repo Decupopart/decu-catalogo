@@ -41669,5 +41669,24 @@
     "emocion": "Armonía",
     "impacto_visual": "Equilibrado",
     "tecnica_visual": "Ilustrativa"
+  },
+  {
+    "codigo": "3606",
+    "mas_vendido": false,
+    "imagen": "media/catalogo/3606_PRODUCTO_D_01-4280d3f574c1-640.webp",
+    "nombre": "Trama de savia",
+    "categoria": "Botanica",
+    "subcategoria": "Hojas",
+    "tonalidad": "Frío",
+    "colores": [
+      "verde",
+      "beige"
+    ],
+    "orientacion": "diptico",
+    "ambiente": "Hall de Entrada",
+    "estilo": "Boho",
+    "emocion": "Armonía",
+    "impacto_visual": "Protagonista",
+    "tecnica_visual": "Ilustrativa"
   }
 ]
