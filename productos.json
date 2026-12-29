@@ -41688,5 +41688,25 @@
     "emocion": "Armonía",
     "impacto_visual": "Protagonista",
     "tecnica_visual": "Ilustrativa"
+  },
+  {
+    "codigo": "3607",
+    "mas_vendido": false,
+    "imagen": "media/catalogo/3607_PRODUCTO_D_01-d45d129714c9-640.webp",
+    "nombre": "Corolas entre planos",
+    "categoria": "Botanica",
+    "subcategoria": "Flores",
+    "tonalidad": "Cálido",
+    "colores": [
+      "blanco",
+      "beige",
+      "marron"
+    ],
+    "orientacion": "diptico",
+    "ambiente": "Hall de Entrada",
+    "estilo": "Moderno",
+    "emocion": "Armonía",
+    "impacto_visual": "Protagonista",
+    "tecnica_visual": "Pictórica"
   }
 ]

@@ -25916,5 +25916,18 @@
     "panel_ancho_cm": 40,
     "panel_alto_cm": 60,
     "separacion_cm": 3
+  },
+  "3607": {
+    "modelo": "https://wild-cake-b28f.pablomolina2956.workers.dev/3607.glb",
+    "poster": "https://wild-cake-b28f.pablomolina2956.workers.dev/3607-poster.jpg",
+    "qr": "https://wild-cake-b28f.pablomolina2956.workers.dev/3607-qr.png",
+    "ancho_cm": 83,
+    "alto_cm": 60,
+    "profundidad_cm": 2.5,
+    "piezas": 2,
+    "ar_verificado": true,
+    "panel_ancho_cm": 40,
+    "panel_alto_cm": 60,
+    "separacion_cm": 3
   }
 }
