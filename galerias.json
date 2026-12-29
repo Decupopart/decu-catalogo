@@ -213455,19 +213455,19 @@
         "etiqueta": "Obra",
         "variantes": {
           "160": {
-            "ruta": "media/catalogo/3605_PRODUCTO_D_01-5ffd6b1a89b5-160.webp",
+            "ruta": "media/catalogo/3605_PRODUCTO_D_01-0e3d54e402d6-160.webp",
             "ancho": 160,
-            "bytes": 1240
+            "bytes": 1418
           },
           "640": {
-            "ruta": "media/catalogo/3605_PRODUCTO_D_01-7007a6e821e6-640.webp",
+            "ruta": "media/catalogo/3605_PRODUCTO_D_01-86e54f92d487-640.webp",
             "ancho": 640,
-            "bytes": 23344
+            "bytes": 28342
           },
           "1254": {
-            "ruta": "media/catalogo/3605_PRODUCTO_D_01-7b77212679e4-1254.webp",
+            "ruta": "media/catalogo/3605_PRODUCTO_D_01-3b5e1d5182d3-1254.webp",
             "ancho": 1254,
-            "bytes": 220934
+            "bytes": 227732
           }
         }
       },
@@ -213557,19 +213557,19 @@
         "etiqueta": "Obra",
         "variantes": {
           "160": {
-            "ruta": "media/catalogo/3606_PRODUCTO_D_01-cd61cb5c0bbf-160.webp",
+            "ruta": "media/catalogo/3606_PRODUCTO_D_01-1f3d3263f247-160.webp",
             "ancho": 160,
-            "bytes": 4840
+            "bytes": 5356
           },
           "640": {
-            "ruta": "media/catalogo/3606_PRODUCTO_D_01-4280d3f574c1-640.webp",
+            "ruta": "media/catalogo/3606_PRODUCTO_D_01-5f1a1d17a8c5-640.webp",
             "ancho": 640,
-            "bytes": 64352
+            "bytes": 69848
           },
           "1254": {
-            "ruta": "media/catalogo/3606_PRODUCTO_D_01-bc34a50d7d8c-1254.webp",
+            "ruta": "media/catalogo/3606_PRODUCTO_D_01-6a79b0c78c1b-1254.webp",
             "ancho": 1254,
-            "bytes": 315072
+            "bytes": 324148
           }
         }
       },
