@@ -27,7 +27,11 @@ def preparar(origen, sitio, codigos, ambientes=("03", "04"), base_url=None):
             raise ValueError(f"Orientación no compatible: {codigo}: {orientacion}")
         letra = "H" if orientacion == "horizontal" else "V"
         nombres = [f"{codigo}_PRODUCTO_{letra}_01", *[f"{codigo}_AMBIENTE_{letra}_{a}" for a in ambientes], f"{codigo}_PRODUCTO_D_01"]
-        for nombre, etiqueta in zip(nombres, ("Obra", "Ambiente 1", "Ambiente 2", "Detalle")):
+        etiquetas = ("Obra", "Ambiente 1", "Ambiente 2", "Detalle")
+        if orientacion == "horizontal":
+            nombres.insert(1, f"{codigo}_AMBIENTE_H_01")
+            etiquetas = ("Obra", "Living", "Comedor", "Dormitorio", "Detalle")
+        for nombre, etiqueta in zip(nombres, etiquetas):
             archivo = origen / (nombre + ".jpg")
             if not archivo.is_file():
                 raise ValueError(f"Falta {archivo.name}; no se actualizó el lote.")
