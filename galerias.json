@@ -207829,19 +207829,19 @@
         "etiqueta": "Ambiente 1",
         "variantes": {
           "160": {
-            "ruta": "media/catalogo/3602_AMBIENTE_V_02-7b9a4dd9133c-160.webp",
+            "ruta": "media/catalogo/3602_AMBIENTE_V_02-10be4c6b2a66-160.webp",
             "ancho": 160,
-            "bytes": 2568
+            "bytes": 2400
           },
           "640": {
-            "ruta": "media/catalogo/3602_AMBIENTE_V_02-273988502e70-640.webp",
+            "ruta": "media/catalogo/3602_AMBIENTE_V_02-6c09c30b5a77-640.webp",
             "ancho": 640,
-            "bytes": 56964
+            "bytes": 33468
           },
           "1254": {
-            "ruta": "media/catalogo/3602_AMBIENTE_V_02-cef7b467f4f1-1254.webp",
+            "ruta": "media/catalogo/3602_AMBIENTE_V_02-c407d2a28cf0-1254.webp",
             "ancho": 1254,
-            "bytes": 232488
+            "bytes": 152222
           }
         }
       },
