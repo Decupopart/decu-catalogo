@@ -41708,5 +41708,24 @@
     "emocion": "Armonía",
     "impacto_visual": "Protagonista",
     "tecnica_visual": "Pictórica"
+  },
+  {
+    "codigo": "3608",
+    "mas_vendido": false,
+    "imagen": "media/catalogo/3608_PRODUCTO_T_01-fe34d6cb158e-640.webp",
+    "nombre": "Herbario de tinta",
+    "categoria": "Botanica",
+    "subcategoria": "Flores",
+    "tonalidad": "Neutro",
+    "colores": [
+      "blanco",
+      "amarillo"
+    ],
+    "orientacion": "triptico",
+    "ambiente": "Comedor",
+    "estilo": "Moderno",
+    "emocion": "Armonía",
+    "impacto_visual": "Protagonista",
+    "tecnica_visual": "Ilustrativa"
   }
 ]
